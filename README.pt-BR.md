@@ -65,7 +65,7 @@ Em `research/<tema>/`, abra `relatorio.md` para a resposta, `fontes.md` para as 
 
 O conteúdo para o usuário sai no idioma escolhido no briefing. Nomes internos de arquivos, pastas e chaves JSON ficam em português em qualquer idioma; o [README em inglês](README.md#outputs) traz um glossário deles.
 
-Requisitos: Python 3.9 ou mais recente (só biblioteca padrão) e um cliente que leia as fontes autorizadas, grave na pasta de saída e execute Python. A verificação independente usa um segundo contexto; se o cliente só oferecer um, a skill apresenta essa limitação antes de prosseguir. O [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) é opcional, para legendas de vídeos na família de especialistas. Vídeo vem **desligado por padrão**; ligue no briefing só onde os termos da plataforma permitirem baixar legendas. Os `fluxos/*.js` são para a ferramenta Workflow do Claude Code; outros harnesses seguem os [adaptadores](skills/extensive-research/adaptadores).
+Requisitos: Python 3.10 ou mais recente (só biblioteca padrão) e um cliente que leia as fontes autorizadas, grave na pasta de saída e execute Python. A verificação independente usa um segundo contexto; se o cliente só oferecer um, a skill apresenta essa limitação antes de prosseguir. O [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) é opcional, para legendas de vídeos na família de especialistas. Vídeo vem **desligado por padrão**; ligue no briefing só onde os termos da plataforma permitirem baixar legendas. Os `fluxos/*.js` são para a ferramenta Workflow do Claude Code; outros harnesses seguem os [adaptadores](skills/extensive-research/adaptadores).
 
 ## Uso responsável
 

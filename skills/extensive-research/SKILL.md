@@ -2,7 +2,7 @@
 name: extensive-research
 description: Multi-agent deep research with independent verification. Use when the user wants a question answered with source-linked, independently verified claims (report mode) or a defined universe enumerated one row per entity (census mode), or wants to resume a saved research run.
 license: Apache-2.0
-compatibility: Requires Python 3.9+, file write access and web or source access. Independent verification needs subagents or a second context. yt-dlp is optional (video captions). fluxos/*.js need the Claude Code Workflow tool.
+compatibility: Requires Python 3.10+, file write access and web or source access. Independent verification needs subagents or a second context. yt-dlp is optional (video captions). fluxos/*.js need the Claude Code Workflow tool.
 metadata:
   version: "0.1.0"
   repository: https://github.com/gsouza0/extensive-research

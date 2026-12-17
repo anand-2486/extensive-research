@@ -78,7 +78,7 @@ User-facing content is written in the language you choose in the brief. Internal
 
 ## Requirements
 
-- Python 3.9 or later (standard library only).
+- Python 3.10 or later (standard library only).
 - A client that can read the sources you authorize, write to the output folder and run Python.
 - Independent verification uses a second context (subagents). If the client offers only one context, the skill says so in the brief and labels the review as same-context.
 - Optional: [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) for video captions in the experts family. Video is **off by default**; enable it in the brief only where downloading captions is allowed by the platform's terms.
