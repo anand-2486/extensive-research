@@ -1,0 +1,166 @@
+{
+ "lote": 0,
+ "vereditos": [
+  {
+   "id": "c0001",
+   "status": "confirmada",
+   "nota": "Read the Kim & Webb (2022, Language Learning 72(1), published 2022-02-06) abstract via the Crossref record of the DOI (Wiley page returned 403): 'We retrieved 98 effect sizes from 48 experiments (N = 3,411)' and 'spacing had a medium-to-large effect on second language learning'. Numbers, scope and attribution match. Note: a narrative review (Serrano 2022, SSLLT) describes the same meta-analysis as covering 37 experimental studies; this is a study count, not a contradiction of 48 experiments. The pooled result covers all L2 learning targets, not vocabulary alone.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0002",
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'shorter spacing was as effective as longer spacing in immediate posttests but was less effective in delayed posttests than longer spacing'. Matches as written. A 2026 citing paper (Zheng, Nakata, Clenton & Boutorwick, SSLLT 16(2)) reports the lag-effect values as g = -0.15 (immediate, n.s.) and g = 0.40 (delayed); those values come from a secondary source and were not checked against the paywalled article.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0003",
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'equal and expanding spacing were statistically equivalent'. Supports the claim. Keep visible that a single L2 experiment (Nakata 2015, c0014) found a small but significant expanding advantage, so this is a pooled null, not a uniform result.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0004",
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'variability in spacing effect size across studies was explained methodologically by the learning target, number of sessions, type of practice, activity type, feedback timing, and retention interval'. The six moderators match. The conclusion about not applying a single pooled effect is the finder's inference, but it follows from the abstract. The secondary source Zheng et al. (2026) reports larger effects for L2 vocabulary (g = 0.76 to 1.15) than for grammar (g = 0.11 to 0.14), per Kim & Webb. Those values were not checked in the primary.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0005",
+   "status": "plausivel",
+   "nota": "The primary article is paywalled (Wiley 403; OpenAlex marks it closed, with no repository copy), so I could not check the g values in its tables. A second, independent secondary source I read in full, Zheng, Nakata, Clenton & Boutorwick (2026), SSLLT 16(2), p. 365 footnote 1 (https://doi.org/10.14746/ssllt.49487), states: 'spacing yields a small to medium effect (g = 0.58) on immediate posttests and a medium to large effect (g = 0.80) on delayed posttests compared to massing'. That matches the g = 0.80 delayed figure, and its 'medium-to-large' label agrees with the primary abstract. The support is secondary only.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": true
+  },
+  {
+   "id": "c0021",
+   "status": "confirmada",
+   "nota": "Opened the Vanderbilt ELC PDF ('updated June 25, 2021'; PDF metadata creation date 2021-06-25): 'Research findings on this strategy are mixed, although employing the spacing effect by revisiting your study-words at expanded intervals is generally considered effective compared to massed practice.' Matches. The guide is the primary source for its own advice. It is practitioner guidance more than 24 months old.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0022",
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'the longer the interval between study sessions, the better your long-term retention will be, but if you only need to remember words for a short time, shorter gaps between study sessions give better results.' Matches as written. The guide cites Rohrer & Pashler 2010, Bahrick & Hall 2005 and Carpenter et al. 2012 for this.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0023",
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'tests in seven days produced better results with 1-day gaps; tests in 35 days required 11-day gaps ... for a test in 70 days, studying with a 21-day gap was more profitable', with footnote 7 citing Carpenter et al. (2012). Matches the guide as written. The underlying experiment was not checked; the guide attributes it to 'some studies'.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0024",
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'The first time you quiz yourself after initial study should be 10-20% of the time you want to retain the words. Subsequent study/quizzing sessions should be progressively further apart.' Footnote 8 cites Guo (2018), Language Learning Journal, on L2 vocabulary (initial test interval), and footnote 9 cites Rohrer (2015) for the expanding part. Matches. Guo (2018) itself was not opened.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0025",
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'Since recall produces better retention than just recognizing a word, you should quiz yourself in some form at each study session.' Footnote 11 cites Nakata (2008), ReCALL 20(1), 'English vocabulary learning with word lists, word cards and computers'. Matches as written. Nakata (2008) was not opened.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0011",
+   "status": "confirmada",
+   "nota": "Read the Cepeda et al. (2008, Psychological Science 19(11)) abstract via Europe PMC for PMID 19076480: 'more than 1,350 individuals', 'a gap of up to 3.5 months', 'final test ... delay of up to 1 year', performance 'at first increased, and then gradually reduced', and an optimal gap that 'declined from about 20 to 40% of a 1-week test delay to about 5 to 10% of a 1-year test delay'. The in-press manuscript (eScholarship qt0kp5q19x) gives 1354 subjects and materials of '32 obscure but true trivia facts', so the claim's 'general-knowledge items, not L2 vocabulary' holds; more precisely, they were obscure trivia facts.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0013",
+   "status": "confirmada",
+   "nota": "Read the Bahrick, Bahrick, Bahrick & Bahrick (1993, Psychological Science) abstract via the Crossref record of the DOI (the FIU repository returned 403): 'In a 9-year longitudinal investigation, 4 subjects learned and relearned 300 English-foreign language word pairs. Either 13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days', and longer intervals gave 'substantially higher retention'. Additional detail: 13 sessions at 56 days matched 26 at 14 days, and retention was tested 1, 2, 3 or 5 years after training. Cepeda et al. (2008) confirm the fixed-performance-criterion design ('trained to a fixed performance criterion within each study session'). The limitations are the finder's but are well grounded.",
+   "fonte_primaria": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0020",
+   "status": "plausivel",
+   "nota": "Checked in the Cepeda et al. (2008) in-press manuscript (eScholarship qt0kp5q19x), the primary for both halves. The 'later authors' are Cepeda et al. themselves: 'The Bahrick studies might appear to suggest that over these long intervals, spacing effects may be monotonic in character, rather than showing an inverted-U shape', but they immediately qualify this: '56 days is actually a relatively short proportion of the extremely long retention intervals', which implies the apparent monotonicity reflects a small gap/retention-interval ratio, not a true boundary condition. The asymmetry is confirmed: costs of a longer-than-optimal gap 'are much smaller than the costs of using too small a gap value'. The claim is supported in substance, but it presents the monotonic reading without the authors' qualification, and the 'press account, unverified' label is now outdated.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0030",
+   "status": "confirmada",
+   "nota": "Opened the Expertium benchmark page (undated; it mentions FSRS-7 as the final version, so it is recent): 'This benchmark is based on 9,999 collections and 349,923,850 reviews ... the real number of reviews used for evaluation is around 350 million', and 'FSRS-6 (with recency weighting) has a 99.6% superiority over Anki SM-2, meaning that for 99.6% of users, log loss will be lower with FSRS-6 than with SM-2'. The claim's caveat that this measures prediction of recall is supported by the page's definition of log loss. 'Not restricted to language study' is an inference from 'In Anki, each user makes their own flashcards'; the page does not state the deck subjects.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0031",
+   "status": "confirmada",
+   "nota": "Expertium benchmark: SM-2 is 'the only algorithm in the entire benchmark that wasn't originally designed to predict probabilities'; 'We put a not-so-rigorous interval-to-probability converter on top of it'; 'There is no way to have a truly fair, no caveats, comparison between FSRS and SM-2.' Matches. Minor wording: the page says SM-2 was not designed to predict probabilities, rather than that it does not predict them.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0032",
+   "status": "confirmada",
+   "nota": "Expertium benchmark: 'all spaced repetition algorithms have rather unimpressive AUC scores'; 'FSRS-6 (recency) optimized vs FSRS-6 with default parameters: 84.3% superiority', explained as 'in 16% of cases, FSRS fails to generalize ... more likely to happen if the amount of data (reviews) is low'; and 'We cannot benchmark proprietary algorithms, such as the latest SuperMemo algorithms.' All three limits match.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0006",
+   "status": "confirmada",
+   "nota": "Read the Cepeda et al. (2006, Psychological Bulletin) abstract via Europe PMC for PMID 16719566 (the PubMed page blocked the fetch with a cookie wall): '839 assessments of distributed practice in 317 experiments located in 184 articles' and 'ISI and retention interval operate jointly to affect final-test retention; specifically, the ISI producing maximal retention increased as retention interval increased'. Matches. The scope is verbal recall tasks in general, not L2 vocabulary specifically.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0012",
+   "status": "confirmada",
+   "nota": "Same primary as c0006: Cepeda et al. (2006) abstract via Europe PMC confirms the 839/317/184 counts and the joint ISI x retention-interval finding as written. This duplicates c0006: same source, same numbers and same finding, reached from angle a2.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "duplicata_de": "c0006"
+  },
+  {
+   "id": "c0014",
+   "status": "confirmada",
+   "nota": "Read the Nakata (2015, Studies in Second Language Acquisition) abstract on the Cambridge page: 'One hundred and twenty-eight Japanese college students studied 20 English-Japanese word pairs'; expanding vs. equal spacing and massed/short/medium/long amounts were manipulated; 'a limited, yet statistically significant, advantage of expanding spacing'; the amount of spacing was significant with 'large effect sizes'. Matches as written ('college' = university). The claim's own caveat stands: exact intervals and effect sizes were not checked in the full text.",
+   "fonte_primaria": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0015",
+   "status": "plausivel",
+   "nota": "Both originals' abstracts were read. Schuetze (Language Teaching Research, online 2014-08, issue 2015; doi 10.1177/1362168814541726): 'in regards to short-term gains, the expanded group obtained higher mean scores than the uniform group, whereas in the long-term test it was the other way round'. This supports the claim. Kang, Lindsey, Mozer & Pashler (2014, Psychonomic Bulletin & Review; Europe PMC PMID 24744260): for foreign vocabulary trained over four weeks, expanding practice 'produced recall equivalent to that from equal-interval practice on a final test given eight weeks after training'. Discrepancy: the final test came eight weeks after training, not 'over four weeks' (the four weeks was the training period). The claim also omits that 'the expanding schedule yielded much higher average recallability over the whole training period'. The overall point that the evidence is mixed holds, but the Kang description needs correcting.",
+   "fonte_primaria": "https://doi.org/10.3758/s13423-014-0636-z",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  }
+ ]
+}

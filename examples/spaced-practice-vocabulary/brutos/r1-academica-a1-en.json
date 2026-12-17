@@ -1,0 +1,219 @@
+{
+  "familia": "academica",
+  "angulo": "a1",
+  "agente": "academica:a1:en",
+  "consultas": [
+    "Kim Webb 2022 spaced practice second language learning meta-analysis Language Learning effect size",
+    "Cepeda 2006 distributed practice verbal recall tasks review and quantitative synthesis Psychological Bulletin",
+    "Latimier Peyre Ric 2021 benefits of retrieval practice and spacing meta-analysis Educational Psychology Review",
+    "Donovan Radosevich 1999 meta-analytic review distribution of practice effects Journal of Applied Psychology",
+    "Kim and Webb 2022 spacing meta-analysis L2 vocabulary learning target effect size g immediate delayed posttest 98 effect sizes"
+  ],
+  "itens": [
+    {
+      "afirmacao": "Spacing has a medium-to-large benefit for second-language learning overall: a 2022 meta-analysis of 98 effect sizes from 48 experiments (N = 3,411) found spaced practice beat massed practice.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://doi.org/10.1111/lang.12479",
+          "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+          "autor": "Su Kyung Kim; Stuart Webb",
+          "data": "2022",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "In the L2 meta-analysis, shorter spacing matched longer spacing on immediate posttests but was less effective than longer spacing on delayed posttests, so the benefit of longer gaps shows up in retention, not at once.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://doi.org/10.1111/lang.12479",
+          "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+          "autor": "Su Kyung Kim; Stuart Webb",
+          "data": "2022",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "Equal-interval and expanding-interval schedules did not differ statistically in the L2 spacing meta-analysis, so expanding schedules show no demonstrated advantage over equal spacing.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://doi.org/10.1111/lang.12479",
+          "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+          "autor": "Su Kyung Kim; Stuart Webb",
+          "data": "2022",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "Heterogeneity in L2 spacing effects is explained by moderators including learning target, number of sessions, type of practice, activity type, feedback timing and retention interval, so a single pooled effect size should not be applied to every vocabulary task.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://doi.org/10.1111/lang.12479",
+          "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+          "autor": "Su Kyung Kim; Stuart Webb",
+          "data": "2022",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "A figure of g = 0.80 for delayed posttests in L2 learning is attributed to Kim & Webb (2022) by a secondary source, but the immediate/delayed g values could not be confirmed in the primary article in this round; treat as unverified.",
+      "angulo": "a1",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "url": "https://doi.org/10.1111/lang.12479",
+          "titulo": "Kim & Webb (2022), as cited by a secondary source",
+          "autor": "Su Kyung Kim; Stuart Webb",
+          "data": "2022",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "g = 0.80, with a delayed post-test (citing source; not verified against the article)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "The general verbal-learning meta-analysis (839 assessments, 317 experiments, 184 articles) found that the inter-study gap and the retention interval jointly determine retention: the gap that maximizes final recall grows as the retention interval grows.",
+      "angulo": "a1",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+          "titulo": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+          "autor": "Cepeda; Pashler; Vul; Wixted; Rohrer",
+          "data": "2006",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "839 assessments of distributed practice in 317 experiments located in 184 articles"
+        }
+      ]
+    },
+    {
+      "afirmacao": "Across domains, an older meta-analysis of 63 studies and 112 effect sizes found a mean weighted effect of 0.46 favoring spaced over massed practice, and reported that the effect depends on task domain and lag, with longer gaps sometimes raising and sometimes lowering it.",
+      "angulo": "a1",
+      "confianca": "alta",
+      "fontes": [
+        {
+          "url": "https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf",
+          "titulo": "A meta-analytic review of the distribution of practice effect: Now you see it, now you don't",
+          "autor": "John J. Donovan; David J. Radosevich",
+          "data": "1999",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "63 studies with 112 effect sizes yielded an overall mean weighted effect size of 0.46"
+        }
+      ]
+    },
+    {
+      "afirmacao": "A meta-analysis of 29 studies on spacing out retrieval practice found a strong benefit over massed retrieval practice (Hedges g = 0.74), with no significant difference between expanding and uniform schedules (g = 0.034).",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://link.springer.com/10.1007/s10648-020-09572-8",
+          "titulo": "The Benefits of Spacing Out Retrieval Practice (meta-analysis)",
+          "autor": "Latimier; Peyre; Ramus",
+          "data": "2021",
+          "tipo": "primaria",
+          "idioma": "en",
+          "trecho": "29 studies; spaced vs massed retrieval practice g = 0.74 (per search snippet; abstract not opened)"
+        }
+      ]
+    },
+    {
+      "afirmacao": "A 2022 review states that longer retention intervals on average require longer spacing and more repetitions, and that more spacing is not always better; optimal spacing depends on how far away the final test is.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://www.nature.com/articles/s44159-022-00089-1",
+          "titulo": "The science of effective learning with spacing and retrieval practice",
+          "autor": "Carpenter; Pan; Butler",
+          "data": "2022",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "Longer retention intervals, on average, require longer spacing and more repetitions."
+        }
+      ]
+    },
+    {
+      "afirmacao": "A 2022 review reports a moderate positive correlation (r = .34) between spacing length and final retention performance and cites g = 0.74 for spaced vs massed practice, but it contains no passage specific to language or vocabulary learning, so the vocabulary-specific evidence rests on the Kim & Webb meta-analysis.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551",
+          "titulo": "Review on cognitive science and instruction (spacing, interleaving, retrieval)",
+          "autor": "",
+          "data": "2024",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "The benefit of spacing spans different learning materials."
+        }
+      ]
+    }
+  ],
+  "canais": [
+    {
+      "canal": "Web search (general index)",
+      "url_base": "https://www.google.com/",
+      "como": "search",
+      "resultado": "ok",
+      "nota": "Found all target meta-analyses; mostly abstract-level snippets."
+    },
+    {
+      "canal": "PubMed",
+      "url_base": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+      "como": "html",
+      "resultado": "bloqueado",
+      "nota": "Cookie wall; abstract not retrieved."
+    },
+    {
+      "canal": "Springer (Latimier et al.)",
+      "url_base": "https://link.springer.com/",
+      "como": "html",
+      "resultado": "bloqueado",
+      "nota": "Redirect to auth; abstract not opened."
+    },
+    {
+      "canal": "Wiley (Kim & Webb)",
+      "url_base": "https://doi.org/10.1111/lang.12479",
+      "como": "html",
+      "resultado": "nao_tentado",
+      "nota": "Not fetched directly; Bohrium mirror blocked by WAF; UWO thesis repository redirected."
+    },
+    {
+      "canal": "gwern.net PDF (Donovan & Radosevich)",
+      "url_base": "https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf",
+      "como": "pdf",
+      "resultado": "ilegivel",
+      "nota": "Binary PDF saved locally but not text-extracted; figures from search summary."
+    },
+    {
+      "canal": "PMC review (PMC10950551)",
+      "url_base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551",
+      "como": "html",
+      "resultado": "ok",
+      "nota": "Read; no L2-specific content."
+    }
+  ],
+  "notas": "Gaps: Kim & Webb immediate vs delayed g values and learning-target (vocabulary) subgroup effect not confirmed from the article; Janiszewski 2003, Lee & Genovese 1988 and Moss 1996 not searched; no L2-vocabulary-specific moderators beyond the abstract. Several figures come from search summaries, not the opened papers, so confidence is capped at media. Next round: open Kim & Webb full text or the UWO dissertation PDF."
+}

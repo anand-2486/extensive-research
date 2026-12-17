@@ -63,6 +63,8 @@ Antes de começar, o agente propõe um briefing. Você ajusta pergunta ou univer
 
 Em `research/<tema>/`, abra `relatorio.md` para a resposta, `fontes.md` para as referências e `canais.md` para a cobertura. O modo relatório entrega também `claims.json`. O censo entrega `linhas.csv` e `linhas.json`. A pasta contém o briefing, os arquivos de rodada e os vereditos necessários à retomada. [Exemplos de leitura das saídas](examples.pt-BR.md)
 
+**Execução real (em inglês):** [prática espaçada para vocabulário de língua estrangeira](examples/spaced-practice-vocabulary/relatorio.md), um relatório de esforço rápido com 37 afirmações candidatas, verificação independente em 2 lotes e 1 revisão adversarial: 26 confirmadas e 10 plausíveis no relatório final. A [pasta](examples/spaced-practice-vocabulary) traz todos os arquivos intermediários.
+
 O conteúdo para o usuário sai no idioma escolhido no briefing. Nomes internos de arquivos, pastas e chaves JSON ficam em português em qualquer idioma; o [README em inglês](README.md#outputs) traz um glossário deles.
 
 Requisitos: Python 3.10 ou mais recente (só biblioteca padrão) e um cliente que leia as fontes autorizadas, grave na pasta de saída e execute Python. A verificação independente usa um segundo contexto; se o cliente só oferecer um, a skill apresenta essa limitação antes de prosseguir. O [`yt-dlp`](https://github.com/yt-dlp/yt-dlp) é opcional, para legendas de vídeos na família de especialistas. Vídeo vem **desligado por padrão**; ligue no briefing só onde os termos da plataforma permitirem baixar legendas. Os `fluxos/*.js` são para a ferramenta Workflow do Claude Code; outros harnesses seguem os [adaptadores](skills/extensive-research/adaptadores).

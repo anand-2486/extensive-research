@@ -1,0 +1,222 @@
+{
+  "familia": "web",
+  "angulo": "a1",
+  "agente": "web:a1:en",
+  "consultas": [
+    "spaced repetition vocabulary learning spacing effect guidance learning center",
+    "Education Endowment Foundation OR Deans for Impact spaced practice retrieval practice evidence",
+    "Learning Scientists spaced practice downloadable materials vocabulary"
+  ],
+  "itens": [
+    {
+      "afirmacao": "A university English language center guide states that spacing study of vocabulary is generally considered more effective than massing, while describing the research findings as mixed.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+          "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+          "autor": "Vanderbilt University English Language Center",
+          "data": "2021-06-25",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "Research findings on this strategy are mixed, although employing the spacing effect by revisiting your study-words at expanded intervals is generally considered effective compared to massed practice."
+        }
+      ]
+    },
+    {
+      "afirmacao": "The same guide advises that the best gap depends on the retention goal: longer gaps give better long-term retention, but for a short-term test shorter gaps work better.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+          "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+          "autor": "Vanderbilt University English Language Center",
+          "data": "2021-06-25",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "the longer the interval between study sessions, the better your long-term retention will be, but if you only need to remember words for a short time, shorter gaps between study sessions give better results."
+        }
+      ]
+    },
+    {
+      "afirmacao": "The guide gives example gaps from the research it cites: 1-day gaps for a test in 7 days, 11-day gaps for a test in 35 days, and 21-day gaps for a test in 70 days.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+          "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+          "autor": "Vanderbilt University English Language Center",
+          "data": "2021-06-25",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "tests in seven days produced better results with 1-day gaps; tests in 35 days required 11-day gaps between study sessions for optimal results, and for a test in 70 days, studying with a 21-day gap was more profitable."
+        }
+      ]
+    },
+    {
+      "afirmacao": "Practitioner rule of thumb for vocabulary: the first self-quiz after initial study should come at 10-20% of the time the learner wants to retain the words, with later sessions progressively further apart (the guide cites Guo 2018 on L2 vocabulary for this).",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+          "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+          "autor": "Vanderbilt University English Language Center",
+          "data": "2021-06-25",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "The first time you quiz yourself after initial study should be 10-20% of the time you want to retain the words. Subsequent study/quizzing sessions should be progressively further apart."
+        }
+      ]
+    },
+    {
+      "afirmacao": "The guide recommends quizzing at every study session because recall produces better retention than recognition alone, citing Nakata (2008) on word lists and word cards.",
+      "angulo": "a1",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+          "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+          "autor": "Vanderbilt University English Language Center",
+          "data": "2021-06-25",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "Since recall produces better retention than just recognizing a word, you should quiz yourself in some form at each study session."
+        }
+      ]
+    },
+    {
+      "afirmacao": "Carnegie Mellon's Eberly Center defines practice as spaced when sessions are separated by a day or more and gives a general (not vocabulary-specific) guideline that optimal gaps are roughly 10-20% of the desired retention time, with two or three spaced encounters giving most of the benefit.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/",
+          "titulo": "Spaced practice (Teaching resources)",
+          "autor": "Carnegie Mellon University, Eberly Center",
+          "data": "",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "Optimal gaps are roughly 10-20% of how long you want students to retain the information"
+        }
+      ]
+    },
+    {
+      "afirmacao": "The Deans for Impact practitioner guide on the science of learning advises that spacing intervals can start short for new material and grow longer as the material is better learned, and that effective practice requires effortful retrieval. It is general guidance, not specific to vocabulary.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://www.deansforimpact.org/files/assets/thescienceoflearning2nded.pdf",
+          "titulo": "The Science of Learning (2nd ed.)",
+          "autor": "Deans for Impact",
+          "data": "",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "Spacing intervals can be relatively shorter for newer information (e.g., hours or days); as information becomes better learned, the spacing intervals can get longer (e.g., weeks and months)."
+        }
+      ]
+    },
+    {
+      "afirmacao": "The free Spacing Guide by cognitive scientists Shana Carpenter and Pooja Agarwal (retrievalpractice.org, 2019) is a 12-page practitioner resource defining spacing as spreading lessons and retrieval over time rather than cramming; the page itself contains no vocabulary-specific evidence.",
+      "angulo": "a1",
+      "confianca": "media",
+      "fontes": [
+        {
+          "url": "https://www.retrievalpractice.org/strategies/2019/1/9/download-our-new-spacing-guide-with-practical-strategies-and-research",
+          "titulo": "Download our new Spacing Guide with practical strategies and research",
+          "autor": "Shana K. Carpenter and Pooja K. Agarwal",
+          "data": "2019-01-09",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "spreading lessons and retrieval opportunities out over time so learning is not crammed all at once."
+        }
+      ]
+    },
+    {
+      "afirmacao": "The EEF 2021 review of cognitive science in the classroom (University of Birmingham) found a small positive effect for spaced learning if teachers can overcome practical challenges, and cautioned that evidence from everyday classrooms is limited. Taken from a search-result summary because the EEF page returned HTTP 403; not read directly.",
+      "angulo": "a1",
+      "confianca": "baixa",
+      "fontes": [
+        {
+          "url": "https://educationendowmentfoundation.org.uk/news/new-what-do-we-really-know-about-cognitive-science-in-the-classroom-eef-publishes-new-review-of-the-evidence/",
+          "titulo": "What do we really know about cognitive science in the classroom? EEF publishes new review of the evidence",
+          "autor": "Education Endowment Foundation",
+          "data": "2021",
+          "tipo": "secundaria",
+          "idioma": "en",
+          "trecho": "the evidence for the application of cognitive science principles in everyday classroom conditions is limited"
+        }
+      ]
+    }
+  ],
+  "canais": [
+    {
+      "canal": "Host web search",
+      "url_base": "https://www.google.com/",
+      "como": "search",
+      "resultado": "ok",
+      "nota": "3 queries; results included Vanderbilt, CMU, UMN, EEF, Deans for Impact, retrievalpractice.org"
+    },
+    {
+      "canal": "Vanderbilt ELC PDF",
+      "url_base": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+      "como": "pdf text extraction",
+      "resultado": "ok",
+      "nota": "Read in full after local extraction"
+    },
+    {
+      "canal": "Deans for Impact PDF",
+      "url_base": "https://www.deansforimpact.org/files/assets/thescienceoflearning2nded.pdf",
+      "como": "pdf text extraction",
+      "resultado": "ok",
+      "nota": "Read relevant passage"
+    },
+    {
+      "canal": "CMU Eberly Center",
+      "url_base": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/",
+      "como": "html",
+      "resultado": "ok",
+      "nota": "No publication date shown"
+    },
+    {
+      "canal": "retrievalpractice.org",
+      "url_base": "https://www.retrievalpractice.org/strategies/2019/1/9/download-our-new-spacing-guide-with-practical-strategies-and-research",
+      "como": "html",
+      "resultado": "ok",
+      "nota": "Landing page only; the guide PDF itself was not opened"
+    },
+    {
+      "canal": "EEF news page",
+      "url_base": "https://educationendowmentfoundation.org.uk/news/new-what-do-we-really-know-about-cognitive-science-in-the-classroom-eef-publishes-new-review-of-the-evidence/",
+      "como": "html",
+      "resultado": "bloqueado",
+      "nota": "HTTP 403; claim rests on search summary"
+    },
+    {
+      "canal": "UMN CEI spaced and interleaved practice",
+      "url_base": "https://cei.umn.edu/",
+      "como": "html",
+      "resultado": "bloqueado",
+      "nota": "HTTP 403"
+    },
+    {
+      "canal": "Nature Reviews Psychology (Carpenter & Pan)",
+      "url_base": "https://www.nature.com/articles/s44159-022-00089-1",
+      "como": "html",
+      "resultado": "bloqueado",
+      "nota": "Redirect to auth; belongs to the academic family anyway"
+    },
+    {
+      "canal": "learningscientists.org downloadable materials",
+      "url_base": "https://www.learningscientists.org/",
+      "como": "html",
+      "resultado": "nao_aberto",
+      "nota": "Not opened; no vocabulary handout seen in search"
+    }
+  ],
+  "notas": "Practitioner pages mostly restate Cepeda et al. 2006, Carpenter et al. 2012 and Guo 2018; none gives its own effect size for L2 vocabulary. Next round: open the Carpenter and Agarwal guide PDF, the Learning Scientists spacing materials and the EEF review PDF directly. Vanderbilt guide is from 2021 (older than 24 months, flagged)."
+}

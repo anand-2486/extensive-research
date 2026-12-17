@@ -1,0 +1,203 @@
+{
+ "familia": "academica",
+ "angulo": "a2",
+ "agente": "academica:a2:en",
+ "consultas": [
+  "Cepeda 2008 spacing effects in learning temporal ridgeline optimal retention",
+  "Bahrick 1993 maintenance of foreign language vocabulary and the spacing effect",
+  "Nakata 2015 distributed practice L2 vocabulary expanding vs equal interval flashcards",
+  "Karpicke Roediger 2008 critical importance of retrieval for learning Swahili-English word pairs",
+  "Kornell 2009 optimising learning using flashcards spacing is more effective than cramming",
+  "Pavlik Anderson 2005 practice and forgetting effects on vocabulary memory activation-based model of the spacing effect",
+  "Karpicke Bauernschmidt 2011 spaced retrieval absolute spacing enhances learning regardless of relative spacing",
+  "Cepeda 2006 distributed practice in verbal recall tasks review and quantitative synthesis"
+ ],
+ "itens": [
+  {
+   "afirmacao": "Cepeda et al. (2008), more than 1,350 participants, gaps up to 3.5 months and tests up to 1 year later: recall first rose and then fell as the study gap grew, and the optimal gap increased with the test delay (about 20-40% of a 1-week delay, about 5-10% of a 1-year delay). Facts were general-knowledge items, not L2 vocabulary.",
+   "angulo": "a2",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+     "titulo": "Spacing effects in learning: a temporal ridgeline of optimal retention",
+     "autor": "Cepeda, Vul, Rohrer, Wixted, Pashler",
+     "data": "2008",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "the optimal gap increased as the test delay increased"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Cepeda et al. (2006) synthesized 839 assessments from 317 experiments in 184 articles of verbal recall tasks and found that inter-study interval and retention interval jointly determine retention: the interval giving maximal retention grows as the retention interval grows.",
+   "angulo": "a2",
+   "confianca": "alta",
+   "fontes": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+     "titulo": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+     "autor": "Cepeda, Pashler, Vul, Wixted, Rohrer",
+     "data": "2006",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "839 assessments of distributed practice in 317 experiments located in 184 articles"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Bahrick et al. (1993), a 9-year study of 4 subjects learning 300 English-foreign word pairs with 13 or 26 relearning sessions at 14, 28 or 56 days: longer spacing between sessions improved long-term maintenance. Very small sample and fixed-criterion design limit conclusions on optimal spacing.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://digitalcommons.fiu.edu/psychology_fac/50",
+     "titulo": "Maintenance of Foreign Language Vocabulary and the Spacing Effect",
+     "autor": "Bahrick, Bahrick, Bahrick, Bahrick",
+     "data": "1993",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Nakata (2015), 128 Japanese university students learning 20 English-Japanese word pairs with expanding vs. equal spacing and several spacing amounts: spacing was beneficial and expanding spacing gave a limited but significant advantage over equal spacing. Only the abstract and secondary descriptions were read; effect sizes and exact intervals are unverified.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+     "titulo": "Effects of expanding and equal spacing on second language vocabulary learning",
+     "autor": "Nakata",
+     "data": "2015",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": ""
+    }
+   ]
+  },
+  {
+   "afirmacao": "Evidence on expanding vs. equal schedules is mixed: Schuetze (2015) found an expanding advantage on short-term tests but an equal-spacing advantage long-term, and Kang et al. (2014) found no significant difference on delayed tests over four weeks (as reported in citing papers, not the originals).",
+   "angulo": "a2",
+   "confianca": "baixa",
+   "fontes": [
+    {
+     "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+     "titulo": "Effects of expanding and equal spacing on second language vocabulary learning",
+     "autor": "Nakata",
+     "data": "2015",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": ""
+    }
+   ]
+  },
+  {
+   "afirmacao": "Karpicke and Bauernschmidt (2011) compared expanding, equal and contracting schedules at several levels of total spacing and report that larger absolute spacing enhanced retention whereas the relative schedule made no discernible difference. The headline effect figure was seen only in a blog summary and is unverified.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://pcllab.github.io/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf",
+     "titulo": "Spaced retrieval: Absolute spacing enhances learning regardless of relative spacing",
+     "autor": "Karpicke, Bauernschmidt",
+     "data": "2011",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "Absolute Spacing Enhances Learning Regardless of Relative Spacing"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Karpicke and Roediger (2008), 40 undergraduates learning 40 Swahili-English pairs: repeated studying after a pair was learned had no effect on delayed recall, whereas repeated retrieval practice had a large positive effect (press coverage: about 80% vs. about 35% on the final test). Within-subjects replication (Soderstrom/Kerr/Bjork) reported different results for restudying, a boundary on the null result.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+     "titulo": "The critical importance of retrieval for learning",
+     "autor": "Karpicke, Roediger",
+     "data": "2008",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "repeated testing produced a large positive effect"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Kornell (2009), three experiments with a web-based flashcard program and GRE-type word pairs: studying one large stack (spaced) beat four small stacks (massed), and spacing beat cramming on the last day. Spacing helped about 90% of participants although 72% believed massing had worked better.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://cir.nii.ac.jp/crid/1361699994055985152",
+     "titulo": "Optimising learning using flashcards: Spacing is more effective than cramming",
+     "autor": "Kornell",
+     "data": "2009",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "Spacing is more effective than cramming"
+    }
+   ]
+  },
+  {
+   "afirmacao": "Pavlik and Anderson (2005), Japanese-English vocabulary paired associates: the relative benefit of spacing increased with more practice and with longer retention intervals, consistent with an activation-based model in which strength increments decay as a power function of time.",
+   "angulo": "a2",
+   "confianca": "media",
+   "fontes": [
+    {
+     "url": "https://digitalcommons.memphis.edu/facpubs/8387",
+     "titulo": "Practice and forgetting effects on vocabulary memory: An activation-based model of the spacing effect",
+     "autor": "Pavlik, Anderson",
+     "data": "2005",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": ""
+    }
+   ]
+  },
+  {
+   "afirmacao": "Boundary condition from Bahrick et al. (1993) as read by later authors: over very long intervals spacing effects may be monotonic rather than the inverted-U seen at shorter timescales, while Cepeda et al. (2008) show an inverted-U with too-short gaps costing more than too-long gaps (press account, unverified).",
+   "angulo": "a2",
+   "confianca": "baixa",
+   "fontes": [
+    {
+     "url": "https://digitalcommons.fiu.edu/psychology_fac/50",
+     "titulo": "Maintenance of Foreign Language Vocabulary and the Spacing Effect",
+     "autor": "Bahrick, Bahrick, Bahrick, Bahrick",
+     "data": "1993",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days"
+    },
+    {
+     "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+     "titulo": "Spacing effects in learning: a temporal ridgeline of optimal retention",
+     "autor": "Cepeda, Vul, Rohrer, Wixted, Pashler",
+     "data": "2008",
+     "tipo": "primaria",
+     "idioma": "en",
+     "trecho": "the optimal gap increased as the test delay increased"
+    }
+   ]
+  }
+ ],
+ "canais": [
+  {
+   "canal": "General web search (PubMed, publisher and repository pages)",
+   "url_base": "https://pubmed.ncbi.nlm.nih.gov/",
+   "como": "websearch",
+   "resultado": "ok",
+   "nota": "Abstracts and search summaries only; no full texts opened, so effect sizes are mostly unverified."
+  },
+  {
+   "canal": "Cambridge Core (SSLA)",
+   "url_base": "https://www.cambridge.org/",
+   "como": "websearch",
+   "resultado": "parcial",
+   "nota": "Nakata 2015 abstract-level only."
+  }
+ ],
+ "notas": "Full texts not opened in round 1. Not covered: Rohrer/Taylor, Kang 2014 and Schuetze 2015 originals, Küpper-Tetzel 2014, Bird 2010 (L2 grammar), Kim and Webb 2022 meta-analysis (a1), children/age differences. Items 5 and 10 rest on secondary descriptions."
+}

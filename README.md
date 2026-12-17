@@ -65,6 +65,8 @@ Before starting, the agent proposes a brief. You adjust the question or census u
 
 In `research/<topic>/`, open `relatorio.md` for the answer, `fontes.md` for the references and `canais.md` for coverage. Report mode also writes `claims.json`; census mode writes `linhas.csv` and `linhas.json`. The folder also holds the brief, the round files and the verdicts needed to resume. See [examples of the outputs](examples.md).
 
+**Real run:** [spaced practice for foreign-language vocabulary](examples/spaced-practice-vocabulary/relatorio.md), a quick-effort report with 37 candidate claims from 4 search workers, independent verification in 2 batches and 1 adversarial review: 26 confirmed and 10 plausible claims in the final report. The [folder](examples/spaced-practice-vocabulary) holds every intermediate file, from the brief and raw findings to the verdicts.
+
 User-facing content is written in the language you choose in the brief. Internal file names, folder names and JSON keys are in Portuguese and stay stable across languages:
 
 | Name | Meaning |

@@ -1,0 +1,278 @@
+{
+ "por_dominio": {
+  "doi.org": {
+   "itens": 8,
+   "confirmada": 5,
+   "plausivel": 3
+  },
+  "cdn.vanderbilt.edu": {
+   "itens": 5,
+   "confirmada": 5
+  },
+  "pubmed.ncbi.nlm.nih.gov": {
+   "itens": 4,
+   "confirmada": 3,
+   "duplicata": 1
+  },
+  "expertium.github.io": {
+   "itens": 3,
+   "confirmada": 3
+  },
+  "digitalcommons.fiu.edu": {
+   "itens": 2,
+   "confirmada": 1,
+   "plausivel": 1
+  },
+  "cambridge.org": {
+   "itens": 2,
+   "confirmada": 1,
+   "plausivel": 1
+  },
+  "gwern.net": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "link.springer.com": {
+   "itens": 1,
+   "plausivel": 1
+  },
+  "nature.com": {
+   "itens": 1,
+   "plausivel": 1
+  },
+  "pmc.ncbi.nlm.nih.gov": {
+   "itens": 1,
+   "plausivel": 1
+  },
+  "pcllab.github.io": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "cir.nii.ac.jp": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "digitalcommons.memphis.edu": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "cmu.edu": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "deansforimpact.org": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "retrievalpractice.org": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "educationendowmentfoundation.org.uk": {
+   "itens": 1,
+   "plausivel": 1
+  },
+  "supermemo.com": {
+   "itens": 1,
+   "confirmada": 1
+  },
+  "aclanthology.org": {
+   "itens": 1,
+   "plausivel": 1
+  }
+ },
+ "declarados": [
+  {
+   "canal": "Web search (general index)",
+   "url_base": "https://www.google.com/",
+   "como": "search",
+   "resultado": "ok",
+   "nota": "Found all target meta-analyses; mostly abstract-level snippets.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "PubMed",
+   "url_base": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+   "como": "html",
+   "resultado": "bloqueado",
+   "nota": "Cookie wall; abstract not retrieved.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "Springer (Latimier et al.)",
+   "url_base": "https://link.springer.com/",
+   "como": "html",
+   "resultado": "bloqueado",
+   "nota": "Redirect to auth; abstract not opened.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "Wiley (Kim & Webb)",
+   "url_base": "https://doi.org/10.1111/lang.12479",
+   "como": "html",
+   "resultado": "nao_tentado",
+   "nota": "Not fetched directly; Bohrium mirror blocked by WAF; UWO thesis repository redirected.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "gwern.net PDF (Donovan & Radosevich)",
+   "url_base": "https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf",
+   "como": "pdf",
+   "resultado": "ilegivel",
+   "nota": "Binary PDF saved locally but not text-extracted; figures from search summary.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "PMC review (PMC10950551)",
+   "url_base": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551",
+   "como": "html",
+   "resultado": "ok",
+   "nota": "Read; no L2-specific content.",
+   "arquivo": "r1-academica-a1-en.json"
+  },
+  {
+   "canal": "General web search (PubMed, publisher and repository pages)",
+   "url_base": "https://pubmed.ncbi.nlm.nih.gov/",
+   "como": "websearch",
+   "resultado": "ok",
+   "nota": "Abstracts and search summaries only; no full texts opened, so effect sizes are mostly unverified.",
+   "arquivo": "r1-academica-a2-en.json"
+  },
+  {
+   "canal": "Cambridge Core (SSLA)",
+   "url_base": "https://www.cambridge.org/",
+   "como": "websearch",
+   "resultado": "parcial",
+   "nota": "Nakata 2015 abstract-level only.",
+   "arquivo": "r1-academica-a2-en.json"
+  },
+  {
+   "canal": "Host web search",
+   "url_base": "https://www.google.com/",
+   "como": "search",
+   "resultado": "ok",
+   "nota": "3 queries; results included Vanderbilt, CMU, UMN, EEF, Deans for Impact, retrievalpractice.org",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "Vanderbilt ELC PDF",
+   "url_base": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "como": "pdf text extraction",
+   "resultado": "ok",
+   "nota": "Read in full after local extraction",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "Deans for Impact PDF",
+   "url_base": "https://www.deansforimpact.org/files/assets/thescienceoflearning2nded.pdf",
+   "como": "pdf text extraction",
+   "resultado": "ok",
+   "nota": "Read relevant passage",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "CMU Eberly Center",
+   "url_base": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/",
+   "como": "html",
+   "resultado": "ok",
+   "nota": "No publication date shown",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "retrievalpractice.org",
+   "url_base": "https://www.retrievalpractice.org/strategies/2019/1/9/download-our-new-spacing-guide-with-practical-strategies-and-research",
+   "como": "html",
+   "resultado": "ok",
+   "nota": "Landing page only; the guide PDF itself was not opened",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "EEF news page",
+   "url_base": "https://educationendowmentfoundation.org.uk/news/new-what-do-we-really-know-about-cognitive-science-in-the-classroom-eef-publishes-new-review-of-the-evidence/",
+   "como": "html",
+   "resultado": "bloqueado",
+   "nota": "HTTP 403; claim rests on search summary",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "UMN CEI spaced and interleaved practice",
+   "url_base": "https://cei.umn.edu/",
+   "como": "html",
+   "resultado": "bloqueado",
+   "nota": "HTTP 403",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "Nature Reviews Psychology (Carpenter & Pan)",
+   "url_base": "https://www.nature.com/articles/s44159-022-00089-1",
+   "como": "html",
+   "resultado": "bloqueado",
+   "nota": "Redirect to auth; belongs to the academic family anyway",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "learningscientists.org downloadable materials",
+   "url_base": "https://www.learningscientists.org/",
+   "como": "html",
+   "resultado": "nao_aberto",
+   "nota": "Not opened; no vocabulary handout seen in search",
+   "arquivo": "r1-web-a1-en.json"
+  },
+  {
+   "canal": "WebSearch (host)",
+   "url_base": "",
+   "como": "search",
+   "resultado": "ok",
+   "nota": "4 queries, en only",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "Expertium benchmark page",
+   "url_base": "https://expertium.github.io/",
+   "como": "html",
+   "resultado": "ok",
+   "nota": "No publication date on page",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "ACL Anthology P16-1174",
+   "url_base": "https://aclanthology.org/",
+   "como": "html+pdf",
+   "resultado": "parcial",
+   "nota": "HTML page lacked abstract; read the PDF instead",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "Cambridge ReCALL PDF",
+   "url_base": "https://www.cambridge.org/",
+   "como": "pdf",
+   "resultado": "ok",
+   "nota": "Read from saved PDF; the 'six apps' survey is Kaitsu (2023), not opened directly",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "Seibert Hanson & Brown PDF (andymatuschak.org mirror)",
+   "url_base": "https://andymatuschak.org/",
+   "como": "pdf",
+   "resultado": "parcial",
+   "nota": "Only abstract and introduction read; effect size not extracted",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "SuperMemo blog",
+   "url_base": "https://supermemo.com/",
+   "como": "html",
+   "resultado": "ok",
+   "nota": "Vendor post",
+   "arquivo": "r1-web-a2-en.json"
+  },
+  {
+   "canal": "Lund thesis (Gaaya, Anki, Japanese)",
+   "url_base": "https://www.sol.lu.se/",
+   "como": "pdf",
+   "resultado": "erro",
+   "nota": "HTTP 404 on 2025-08 URL; thesis figures (34% vs 17%) seen only in a search snippet, so not included",
+   "arquivo": "r1-web-a2-en.json"
+  }
+ ]
+}

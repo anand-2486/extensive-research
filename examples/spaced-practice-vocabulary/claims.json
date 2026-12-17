@@ -1,0 +1,1400 @@
+[
+ {
+  "afirmacao": "Spacing has a medium-to-large benefit for second-language learning overall: a 2022 meta-analysis of 98 effect sizes from 48 experiments (N = 3,411) found spaced practice beat massed practice.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0001",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1111/lang.12479",
+    "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+    "autor": "Su Kyung Kim; Stuart Webb",
+    "data": "2022",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the Kim & Webb (2022, Language Learning 72(1), published 2022-02-06) abstract via the Crossref record of the DOI (Wiley page returned 403): 'We retrieved 98 effect sizes from 48 experiments (N = 3,411)' and 'spacing had a medium-to-large effect on second language learning'. Numbers, scope and attribution match. Note: a narrative review (Serrano 2022, SSLLT) describes the same meta-analysis as covering 37 experimental studies; this is a study count, not a contradiction of 48 experiments. The pooled result covers all L2 learning targets, not vocabulary alone.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat (scope). The pooled medium-to-large effect is for explicit, mostly decontextualized knowledge. Zheng, Nakata, Clenton & Boutorwick (2026, SSLLT 16(2), abstract and discussion, read in full) replicated Nakata & Elgort (2021): spacing beat massing on meaning recall and form-meaning matching, but 'For implicit knowledge development, however, (a) neither schedule was effective, and (b) no significant difference was found'. The same paper (footnote 1) says Kim & Webb counted blocked-vs-interleaved comparisons as spacing studies, so the pooled g mixes two manipulations. Serrano (2022, SSLLT 12(3), read in full) reports that Macis et al. (2021) found a significant massed advantage for incidental learning of adjective-noun collocations. Whether Kim & Webb tested for publication bias was not checked (article paywalled).",
+     "fonte_nao_verificada": "https://doi.org/10.14746/ssllt.49487",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "In the L2 meta-analysis, shorter spacing matched longer spacing on immediate posttests but was less effective than longer spacing on delayed posttests, so the benefit of longer gaps shows up in retention, not at once.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0002",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1111/lang.12479",
+    "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+    "autor": "Su Kyung Kim; Stuart Webb",
+    "data": "2022",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'shorter spacing was as effective as longer spacing in immediate posttests but was less effective in delayed posttests than longer spacing'. Matches as written. A 2026 citing paper (Zheng, Nakata, Clenton & Boutorwick, SSLLT 16(2)) reports the lag-effect values as g = -0.15 (immediate, n.s.) and g = 0.40 (delayed); those values come from a secondary source and were not checked against the paywalled article.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat (setting). The pooled lag advantage for longer gaps on delayed tests does not reliably appear in classroom studies of L2 vocabulary. Rogers & Cheung (2021, SSLA 43(5), conceptual replication, abstract read): 66 Hong Kong primary pupils, 1-day vs 8-day lags, test 4 weeks later, 'no significant differences between the two learning schedules'; their 2020 original (Language Teaching Research 24(5)) found a slight advantage for the 1-day lag. Serrano (2022) reviews this and adds Serrano & Huang (2021), where the 1-day intensive condition beat 7-day spacing on the delayed test for intentional contextual word learning, and concludes that 'research on inter-session spacing in classroom settings has generally not provided support for the lag effect'. Zheng et al. (2026) say laboratory lag benefits 'are sometimes not replicated in quasi-experimental classroom research'. The delayed lag figure g = 0.40 remains secondary-only.",
+     "fonte_nao_verificada": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "Equal-interval and expanding-interval schedules did not differ statistically in the L2 spacing meta-analysis, so expanding schedules show no demonstrated advantage over equal spacing.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0003",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1111/lang.12479",
+    "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+    "autor": "Su Kyung Kim; Stuart Webb",
+    "data": "2022",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'equal and expanding spacing were statistically equivalent'. Supports the claim. Keep visible that a single L2 experiment (Nakata 2015, c0014) found a small but significant expanding advantage, so this is a pooled null, not a uniform result.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Heterogeneity in L2 spacing effects is explained by moderators including learning target, number of sessions, type of practice, activity type, feedback timing and retention interval, so a single pooled effect size should not be applied to every vocabulary task.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0004",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1111/lang.12479",
+    "titulo": "The Effects of Spaced Practice on Second Language Learning: A Meta-Analysis",
+    "autor": "Su Kyung Kim; Stuart Webb",
+    "data": "2022",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "98 effect sizes from 48 experiments (N = 3,411) (per search-result summary of the record; abstract not opened)"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Kim & Webb (2022) abstract via Crossref: 'variability in spacing effect size across studies was explained methodologically by the learning target, number of sessions, type of practice, activity type, feedback timing, and retention interval'. The six moderators match. The conclusion about not applying a single pooled effect is the finder's inference, but it follows from the abstract. The secondary source Zheng et al. (2026) reports larger effects for L2 vocabulary (g = 0.76 to 1.15) than for grammar (g = 0.11 to 0.14), per Kim & Webb. Those values were not checked in the primary.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "A figure of g = 0.80 for delayed posttests in L2 learning is attributed to Kim & Webb (2022) by a secondary source, but the immediate/delayed g values could not be confirmed in the primary article in this round; treat as unverified.",
+  "angulo": "a1",
+  "confianca": "baixa",
+  "id": "c0005",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1111/lang.12479",
+    "titulo": "Kim & Webb (2022), as cited by a secondary source",
+    "autor": "Su Kyung Kim; Stuart Webb",
+    "data": "2022",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "g = 0.80, with a delayed post-test (citing source; not verified against the article)"
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "The primary article is paywalled (Wiley 403; OpenAlex marks it closed, with no repository copy), so I could not check the g values in its tables. A second, independent secondary source I read in full, Zheng, Nakata, Clenton & Boutorwick (2026), SSLLT 16(2), p. 365 footnote 1 (https://doi.org/10.14746/ssllt.49487), states: 'spacing yields a small to medium effect (g = 0.58) on immediate posttests and a medium to large effect (g = 0.80) on delayed posttests compared to massing'. That matches the g = 0.80 delayed figure, and its 'medium-to-large' label agrees with the primary abstract. The support is secondary only.",
+   "fonte_primaria": "https://doi.org/10.1111/lang.12479",
+   "antiga": false,
+   "fonte_unica_secundaria": true,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "The general verbal-learning meta-analysis (839 assessments, 317 experiments, 184 articles) found that the inter-study gap and the retention interval jointly determine retention: the gap that maximizes final recall grows as the retention interval grows.",
+  "angulo": "a1",
+  "confianca": "alta",
+  "id": "c0006",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   },
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+    "titulo": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+    "autor": "Cepeda; Pashler; Vul; Wixted; Rohrer",
+    "data": "2006",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "839 assessments of distributed practice in 317 experiments located in 184 articles"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the Cepeda et al. (2006, Psychological Bulletin) abstract via Europe PMC for PMID 16719566 (the PubMed page blocked the fetch with a cookie wall): '839 assessments of distributed practice in 317 experiments located in 184 articles' and 'ISI and retention interval operate jointly to affect final-test retention; specifically, the ISI producing maximal retention increased as retention interval increased'. Matches. The scope is verbal recall tasks in general, not L2 vocabulary specifically.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/16719566/",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Across domains, an older meta-analysis of 63 studies and 112 effect sizes found a mean weighted effect of 0.46 favoring spaced over massed practice, and reported that the effect depends on task domain and lag, with longer gaps sometimes raising and sometimes lowering it.",
+  "angulo": "a1",
+  "confianca": "alta",
+  "id": "c0007",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf",
+    "titulo": "A meta-analytic review of the distribution of practice effect: Now you see it, now you don't",
+    "autor": "John J. Donovan; David J. Radosevich",
+    "data": "1999",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "63 studies with 112 effect sizes yielded an overall mean weighted effect size of 0.46"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the full paper (Donovan & Radosevich, J. Applied Psychology 84(5), 1999). The abstract states 63 studies, 112 effect sizes and an overall mean weighted effect size of 0.46 favouring spaced practice. Task type, intertrial interval and their interaction were significant moderators. By interval category, effects fell from d=0.71 at the shortest interval to 0.16 at the longest. Task-by-interval cells show that the optimal interval differed by task cluster, and that some long intervals negated the benefit. Caveats for vocabulary use: the corpus was dominated by simple motor tasks, rest intervals were often within a session, and low-rigor studies gave larger effects.",
+   "fonte_primaria": "https://www.gwern.net/docs/spaced-repetition/1999-donovan.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "A meta-analysis of 29 studies on spacing out retrieval practice found a strong benefit over massed retrieval practice (Hedges g = 0.74), with no significant difference between expanding and uniform schedules (g = 0.034).",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0008",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://link.springer.com/10.1007/s10648-020-09572-8",
+    "titulo": "The Benefits of Spacing Out Retrieval Practice (meta-analysis)",
+    "autor": "Latimier; Peyre; Ramus",
+    "data": "2021",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "29 studies; spaced vs massed retrieval practice g = 0.74 (per search snippet; abstract not opened)"
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "The Springer page redirected to a login, and HAL served a bot wall. I read the full verbatim abstract reposted by the NYU IFP abstracts service. It matches the claim exactly: 29 studies; subset 1 had 39 effect sizes with spaced vs massed retrieval practice g=0.74; subset 2 had 54 effect sizes and found no significant difference between expanding and uniform schedules (g=0.034). The same source adds a moderator finding: the expanding schedule gains relative to uniform as the number of tests rises. Yan, Sana and Carvalho (2023/2024, PMC10950551) independently cite g=0.74 with I2=49%. The article was published online on 7 Oct 2020, in the 2021 volume. I could not open the primary page itself.",
+   "fonte_primaria": "https://doi.org/10.1007/s10648-020-09572-8",
+   "antiga": true,
+   "fonte_unica_secundaria": true,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "A 2022 review states that longer retention intervals on average require longer spacing and more repetitions, and that more spacing is not always better; optimal spacing depends on how far away the final test is.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0009",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.nature.com/articles/s44159-022-00089-1",
+    "titulo": "The science of effective learning with spacing and retrieval practice",
+    "autor": "Carpenter; Pan; Butler",
+    "data": "2022",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Longer retention intervals, on average, require longer spacing and more repetitions."
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "The attribution is wrong. The quoted sentence ('Longer retention intervals, on average, require longer spacing and more repetitions') appears verbatim in Yan, Sana and Carvalho, 'No Simple Solutions to Complex Problems' (Policy Insights from the Behavioral and Brain Sciences, published online Dec 2023, issue Mar 2024; PMC10950551). The same source also contains 'more spacing is not always better'. I did not find the sentence in Carpenter, Pan and Butler (2022), whose author preprint I opened. That preprint says only that 'there is no universal ideal spacing schedule' and that longer spacing helps once material is well learned but can hurt when it is not. I could not open the published Nature Reviews Psychology version. On substance, the primary study Cepeda et al. (2008, Psychological Science; abstract read) shows that the optimal gap increased with test delay, and that at any test delay performance first rose and then fell as the gap grew. That supports 'depends on how far away the final test is' and 'more spacing is not always better'. 'More repetitions' is not supported by Cepeda 2008, which used two sessions.",
+   "fonte_primaria": "https://doi.org/10.1111/j.1467-9280.2008.02209.x",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "A 2022 review reports a moderate positive correlation (r = .34) between spacing length and final retention performance and cites g = 0.74 for spaced vs massed practice, but it contains no passage specific to language or vocabulary learning, so the vocabulary-specific evidence rests on the Kim & Webb meta-analysis.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0010",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a1",
+    "arquivo": "r1-academica-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551",
+    "titulo": "Review on cognitive science and instruction (spacing, interleaving, retrieval)",
+    "autor": "",
+    "data": "2024",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "The benefit of spacing spans different learning materials."
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Opened PMC10950551. It is Yan, Sana and Carvalho, 'No Simple Solutions to Complex Problems' (published Dec 2023, issue Mar 2024), so the claim's label 'a 2022 review' is wrong. The review cites Latimier et al. (2021) for spaced vs massed g=0.74, which is actually spaced vs massed retrieval practice, and Janiszewski et al. (2003) for r=.34 between spacing length and final retention. Both are second-hand figures. It also says the spacing benefit 'spans different learning materials'. A text search found no mention of vocabulary, foreign language, second language or word pairs. The clause 'so the vocabulary-specific evidence rests on the Kim & Webb meta-analysis' is the finder's own inference and cannot be verified from this source.",
+   "fonte_primaria": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551/",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Cepeda et al. (2008), more than 1,350 participants, gaps up to 3.5 months and tests up to 1 year later: recall first rose and then fell as the study gap grew, and the optimal gap increased with the test delay (about 20-40% of a 1-week delay, about 5-10% of a 1-year delay). Facts were general-knowledge items, not L2 vocabulary.",
+  "angulo": "a2",
+  "confianca": "alta",
+  "id": "c0011",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "titulo": "Spacing effects in learning: a temporal ridgeline of optimal retention",
+    "autor": "Cepeda, Vul, Rohrer, Wixted, Pashler",
+    "data": "2008",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "the optimal gap increased as the test delay increased"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the Cepeda et al. (2008, Psychological Science 19(11)) abstract via Europe PMC for PMID 19076480: 'more than 1,350 individuals', 'a gap of up to 3.5 months', 'final test ... delay of up to 1 year', performance 'at first increased, and then gradually reduced', and an optimal gap that 'declined from about 20 to 40% of a 1-week test delay to about 5 to 10% of a 1-year test delay'. The in-press manuscript (eScholarship qt0kp5q19x) gives 1354 subjects and materials of '32 obscure but true trivia facts', so the claim's 'general-knowledge items, not L2 vocabulary' holds; more precisely, they were obscure trivia facts.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Bahrick et al. (1993), a 9-year study of 4 subjects learning 300 English-foreign word pairs with 13 or 26 relearning sessions at 14, 28 or 56 days: longer spacing between sessions improved long-term maintenance. Very small sample and fixed-criterion design limit conclusions on optimal spacing.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0013",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://digitalcommons.fiu.edu/psychology_fac/50",
+    "titulo": "Maintenance of Foreign Language Vocabulary and the Spacing Effect",
+    "autor": "Bahrick, Bahrick, Bahrick, Bahrick",
+    "data": "1993",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the Bahrick, Bahrick, Bahrick & Bahrick (1993, Psychological Science) abstract via the Crossref record of the DOI (the FIU repository returned 403): 'In a 9-year longitudinal investigation, 4 subjects learned and relearned 300 English-foreign language word pairs. Either 13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days', and longer intervals gave 'substantially higher retention'. Additional detail: 13 sessions at 56 days matched 26 at 14 days, and retention was tested 1, 2, 3 or 5 years after training. Cepeda et al. (2008) confirm the fixed-performance-criterion design ('trained to a fixed performance criterion within each study session'). The limitations are the finder's but are well grounded.",
+   "fonte_primaria": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat (design). In the full text (Psychological Science 4(5), p. 316, Method/Subjects), the four subjects were the authors themselves: 'sharing investigative responsibilities and authorship among 4 subjects who are professional psychologists', two aged 57 and two aged 25-27, with 'self-monitoring of testing procedures'. Subjects were therefore not blind to hypotheses and scored their own tests. Each subject learned a language they had studied before (French for three, German for one). This strengthens the claim's own caution about generalizing from this study to optimal spacing or to typical learners. Copy read: https://www.gwern.net/doc/psychology/spaced-repetition/1993-bahrick.pdf (third-party copy of the published article).",
+     "fonte_nao_verificada": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "Nakata (2015), 128 Japanese university students learning 20 English-Japanese word pairs with expanding vs. equal spacing and several spacing amounts: spacing was beneficial and expanding spacing gave a limited but significant advantage over equal spacing. Only the abstract and secondary descriptions were read; effect sizes and exact intervals are unverified.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0014",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+    "titulo": "Effects of expanding and equal spacing on second language vocabulary learning",
+    "autor": "Nakata",
+    "data": "2015",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": ""
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the Nakata (2015, Studies in Second Language Acquisition) abstract on the Cambridge page: 'One hundred and twenty-eight Japanese college students studied 20 English-Japanese word pairs'; expanding vs. equal spacing and massed/short/medium/long amounts were manipulated; 'a limited, yet statistically significant, advantage of expanding spacing'; the amount of spacing was significant with 'large effect sizes'. Matches as written ('college' = university). The claim's own caveat stands: exact intervals and effect sizes were not checked in the full text.",
+   "fonte_primaria": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Evidence on expanding vs. equal schedules is mixed: Schuetze (2015) found an expanding advantage on short-term tests but an equal-spacing advantage long-term, and Kang et al. (2014) found no significant difference on delayed tests over four weeks (as reported in citing papers, not the originals).",
+  "angulo": "a2",
+  "confianca": "baixa",
+  "id": "c0015",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.cambridge.org/core/journals/studies-in-second-language-acquisition/article/effects-of-expanding-and-equal-spacing-on-second-language-vocabulary-learning/D1D796306985C52F9BE7A1200AC50DB9",
+    "titulo": "Effects of expanding and equal spacing on second language vocabulary learning",
+    "autor": "Nakata",
+    "data": "2015",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": ""
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Both originals' abstracts were read. Schuetze (Language Teaching Research, online 2014-08, issue 2015; doi 10.1177/1362168814541726): 'in regards to short-term gains, the expanded group obtained higher mean scores than the uniform group, whereas in the long-term test it was the other way round'. This supports the claim. Kang, Lindsey, Mozer & Pashler (2014, Psychonomic Bulletin & Review; Europe PMC PMID 24744260): for foreign vocabulary trained over four weeks, expanding practice 'produced recall equivalent to that from equal-interval practice on a final test given eight weeks after training'. Discrepancy: the final test came eight weeks after training, not 'over four weeks' (the four weeks was the training period). The claim also omits that 'the expanding schedule yielded much higher average recallability over the whole training period'. The overall point that the evidence is mixed holds, but the Kang description needs correcting.",
+   "fonte_primaria": "https://doi.org/10.3758/s13423-014-0636-z",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Karpicke and Bauernschmidt (2011) compared expanding, equal and contracting schedules at several levels of total spacing and report that larger absolute spacing enhanced retention whereas the relative schedule made no discernible difference. The headline effect figure was seen only in a blog summary and is unverified.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0016",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://pcllab.github.io/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf",
+    "titulo": "Spaced retrieval: Absolute spacing enhances learning regardless of relative spacing",
+    "autor": "Karpicke, Bauernschmidt",
+    "data": "2011",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "Absolute Spacing Enhances Learning Regardless of Relative Spacing"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the full paper (Karpicke & Bauernschmidt, JEP:LMC 2011). Subjects learned Swahili-English pairs to criterion, then took three repeated tests under expanding, equal or contracting schedules at several levels of absolute spacing. The abstract says increasing absolute spacing 'produced large effects on long-term retention'. It also says 'there was no evidence that a particular relative spacing schedule ... was inherently superior' and 'the relative schedule of repeated tests had no discernible impact'. The headline figure the finder left unverified is in the primary abstract: long intervals between tests gave 'a 200% improvement in long-term retention relative to repeated retrieval with no spacing between tests'.",
+   "fonte_primaria": "https://pcllab.github.io/downloads/2011/2011_Karpicke_Bauernschmidt_JEPLMC.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Karpicke and Roediger (2008), 40 undergraduates learning 40 Swahili-English pairs: repeated studying after a pair was learned had no effect on delayed recall, whereas repeated retrieval practice had a large positive effect (press coverage: about 80% vs. about 35% on the final test). Within-subjects replication (Soderstrom/Kerr/Bjork) reported different results for restudying, a boundary on the null result.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0017",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18276894/",
+    "titulo": "The critical importance of retrieval for learning",
+    "autor": "Karpicke, Roediger",
+    "data": "2008",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "repeated testing produced a large positive effect"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the Science 2008 paper (author PDF). Students learned 40 Swahili-English pairs. Repeated study after first recall 'did not produce any measurable learning a week later'. Final recall was about 80% in the repeated-testing conditions (ST, SNT) versus 36% and 33% when items were dropped from testing (STN, SNTN), so the approximate figures are in the paper itself and do not depend on press coverage. The figure of 40 participants is not in the main text; it comes from the supporting online material, which I did not open. Opened Soderstrom, Kerr and Bjork (Psychological Science 2016, author PDF). Experiment 1 replicated the original result. Experiment 2 manipulated conditions within subjects to control spacing and found that 'both repeated testing and restudying improved learning'. This confirms the boundary on the restudy null result. Note: this is a retrieval-practice finding, not a spacing-vs-massing comparison.",
+   "fonte_primaria": "https://pcllab.github.io/downloads/2008/2008_Karpicke_Roediger_Science.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Kornell (2009), three experiments with a web-based flashcard program and GRE-type word pairs: studying one large stack (spaced) beat four small stacks (massed), and spacing beat cramming on the last day. Spacing helped about 90% of participants although 72% believed massing had worked better.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0018",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cir.nii.ac.jp/crid/1361699994055985152",
+    "titulo": "Optimising learning using flashcards: Spacing is more effective than cramming",
+    "autor": "Kornell",
+    "data": "2009",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "Spacing is more effective than cramming"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the publisher abstract of Kornell (2009, Applied Cognitive Psychology 23, doi 10.1002/acp.1537) via its OpenAlex DOI record. The cited CiNii page is only an index entry. The abstract confirms three experiments using a web-based study program with GRE-type word pairs. One large stack (spaced) beat four small stacks (massed), and spacing also beat cramming on the last day. Spacing was more effective for 90% of participants, yet after the first session 72% believed massing had been more effective. Scope note: the materials were English GRE vocabulary pairs, not foreign-language words.",
+   "fonte_primaria": "https://doi.org/10.1002/acp.1537",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Pavlik and Anderson (2005), Japanese-English vocabulary paired associates: the relative benefit of spacing increased with more practice and with longer retention intervals, consistent with an activation-based model in which strength increments decay as a power function of time.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0019",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://digitalcommons.memphis.edu/facpubs/8387",
+    "titulo": "Practice and forgetting effects on vocabulary memory: An activation-based model of the spacing effect",
+    "autor": "Pavlik, Anderson",
+    "data": "2005",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": ""
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the abstract on the University of Memphis institutional repository (Pavlik & Anderson, Cognitive Science 2005). It reports an experiment on Japanese-English vocabulary paired associates. 'The relative benefit of spacing increased with increased practice and with longer retention intervals.' The data were fitted with an activation-based model in which each practice adds strength that decays as a power function of time. The decay rate depends on activation at the time of practice, which produces the spacing effect and its interactions.",
+   "fonte_primaria": "https://doi.org/10.1207/s15516709cog0000_14",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Boundary condition from Bahrick et al. (1993) as read by later authors: over very long intervals spacing effects may be monotonic rather than the inverted-U seen at shorter timescales, while Cepeda et al. (2008) show an inverted-U with too-short gaps costing more than too-long gaps (press account, unverified).",
+  "angulo": "a2",
+  "confianca": "baixa",
+  "id": "c0020",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "academica",
+    "angulo": "a2",
+    "arquivo": "r1-academica-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://digitalcommons.fiu.edu/psychology_fac/50",
+    "titulo": "Maintenance of Foreign Language Vocabulary and the Spacing Effect",
+    "autor": "Bahrick, Bahrick, Bahrick, Bahrick",
+    "data": "1993",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "13 or 26 relearning sessions were administered at intervals of 14, 28, or 56 days"
+   },
+   {
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+    "titulo": "Spacing effects in learning: a temporal ridgeline of optimal retention",
+    "autor": "Cepeda, Vul, Rohrer, Wixted, Pashler",
+    "data": "2008",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "the optimal gap increased as the test delay increased"
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Checked in the Cepeda et al. (2008) in-press manuscript (eScholarship qt0kp5q19x), the primary for both halves. The 'later authors' are Cepeda et al. themselves: 'The Bahrick studies might appear to suggest that over these long intervals, spacing effects may be monotonic in character, rather than showing an inverted-U shape', but they immediately qualify this: '56 days is actually a relatively short proportion of the extremely long retention intervals', which implies the apparent monotonicity reflects a small gap/retention-interval ratio, not a true boundary condition. The asymmetry is confirmed: costs of a longer-than-optimal gap 'are much smaller than the costs of using too small a gap value'. The claim is supported in substance, but it presents the monotonic reading without the authors' qualification, and the 'press account, unverified' label is now outdated.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "plausivel",
+     "nota": "New caveat. The apparent monotonic long-interval pattern rests entirely on Bahrick et al. (1993), whose four subjects were the authors themselves, self-tested, with only three gaps (14, 28, 56 days) (Method, p. 316). Cepeda et al. (2008) themselves attribute the pattern to 56 days being a small fraction of the retention interval. Treat it as an untested boundary, not evidence of monotonic spacing effects.",
+     "fonte_nao_verificada": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "A university English language center guide states that spacing study of vocabulary is generally considered more effective than massing, while describing the research findings as mixed.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0021",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+    "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+    "autor": "Vanderbilt University English Language Center",
+    "data": "2021-06-25",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Research findings on this strategy are mixed, although employing the spacing effect by revisiting your study-words at expanded intervals is generally considered effective compared to massed practice."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the Vanderbilt ELC PDF ('updated June 25, 2021'; PDF metadata creation date 2021-06-25): 'Research findings on this strategy are mixed, although employing the spacing effect by revisiting your study-words at expanded intervals is generally considered effective compared to massed practice.' Matches. The guide is the primary source for its own advice. It is practitioner guidance more than 24 months old.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "The same guide advises that the best gap depends on the retention goal: longer gaps give better long-term retention, but for a short-term test shorter gaps work better.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0022",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+    "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+    "autor": "Vanderbilt University English Language Center",
+    "data": "2021-06-25",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "the longer the interval between study sessions, the better your long-term retention will be, but if you only need to remember words for a short time, shorter gaps between study sessions give better results."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'the longer the interval between study sessions, the better your long-term retention will be, but if you only need to remember words for a short time, shorter gaps between study sessions give better results.' Matches as written. The guide cites Rohrer & Pashler 2010, Bahrick & Hall 2005 and Carpenter et al. 2012 for this.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat. The guide's 'the longer the interval ... the better your long-term retention' is stronger than the evidence. Cepeda et al. (2008) found an inverted U at every retention interval, so gaps beyond the optimum reduce retention. For L2 vocabulary in classrooms, Rogers & Cheung (2021) found no difference between 1-day and 8-day lags at 4 weeks. Serrano & Huang (2021), as reported by Serrano (2022), found the 1-day schedule better than 7 days on a delayed test. Küpper-Tetzel et al. (2014a, per Serrano 2022) found 1-day lags best at 7 days and no short-vs-long difference at 5 weeks. The short-term half of the guide's advice is consistent with that study.",
+     "fonte_nao_verificada": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "The guide gives example gaps from the research it cites: 1-day gaps for a test in 7 days, 11-day gaps for a test in 35 days, and 21-day gaps for a test in 70 days.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0023",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+    "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+    "autor": "Vanderbilt University English Language Center",
+    "data": "2021-06-25",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "tests in seven days produced better results with 1-day gaps; tests in 35 days required 11-day gaps between study sessions for optimal results, and for a test in 70 days, studying with a 21-day gap was more profitable."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'tests in seven days produced better results with 1-day gaps; tests in 35 days required 11-day gaps ... for a test in 70 days, studying with a 21-day gap was more profitable', with footnote 7 citing Carpenter et al. (2012). Matches the guide as written. The underlying experiment was not checked; the guide attributes it to 'some studies'.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat (provenance and scope). The 1/11/21-day figures come from Cepeda et al. (2008), which the guide reaches through Carpenter et al. (2012). The in-press manuscript (eScholarship qt0kp5q19x, read) says 'For the RIs of 7, 35, 70, and 350 days, the optimal gaps (of those included in the study) were 1, 11, 21, and 21 days'. Three limits follow. The materials were obscure trivia facts, not foreign vocabulary. The optima are the best of a few tested gaps, not estimated optima. The guide omits that the 350-day test had the same 21-day best gap as the 70-day test.",
+     "fonte_nao_verificada": "https://escholarship.org/uc/item/0kp5q19x",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "Practitioner rule of thumb for vocabulary: the first self-quiz after initial study should come at 10-20% of the time the learner wants to retain the words, with later sessions progressively further apart (the guide cites Guo 2018 on L2 vocabulary for this).",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0024",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+    "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+    "autor": "Vanderbilt University English Language Center",
+    "data": "2021-06-25",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "The first time you quiz yourself after initial study should be 10-20% of the time you want to retain the words. Subsequent study/quizzing sessions should be progressively further apart."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'The first time you quiz yourself after initial study should be 10-20% of the time you want to retain the words. Subsequent study/quizzing sessions should be progressively further apart.' Footnote 8 cites Guo (2018), Language Learning Journal, on L2 vocabulary (initial test interval), and footnote 9 cites Rohrer (2015) for the expanding part. Matches. Guo (2018) itself was not opened.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat. The 10-20% rule is a simplification of Cepeda et al. (2008). Their abstract says the optimal gap falls 'from about 20 to 40% of a 1-week test delay to about 5 to 10% of a 1-year test delay', so a fixed 10-20% is too short for retention of about a week and too long for a year or more. The 'progressively further apart' half conflicts with the pooled nulls for expanding vs equal spacing (Kim & Webb 2022, c0003; Latimier et al. 2021, c0008; Karpicke & Bauernschmidt 2011, c0016). Serrano (2022) concludes 'it is not clear yet how long inter-session lags should be in spaced vocabulary practice'.",
+     "fonte_nao_verificada": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "The guide recommends quizzing at every study session because recall produces better retention than recognition alone, citing Nakata (2008) on word lists and word cards.",
+  "angulo": "a1",
+  "confianca": "baixa",
+  "id": "c0025",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+    "titulo": "Academic Vocabulary Guide: Spacing Interaction with Words",
+    "autor": "Vanderbilt University English Language Center",
+    "data": "2021-06-25",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Since recall produces better retention than just recognizing a word, you should quiz yourself in some form at each study session."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Vanderbilt ELC guide (2021): 'Since recall produces better retention than just recognizing a word, you should quiz yourself in some form at each study session.' Footnote 11 cites Nakata (2008), ReCALL 20(1), 'English vocabulary learning with word lists, word cards and computers'. Matches as written. Nakata (2008) was not opened.",
+   "fonte_primaria": "https://cdn.vanderbilt.edu/vu-wpfsx/wp-content/uploads/sites/50/2024/11/VUELC-Academic-Vocabulary-Guide-Spacing-Interaction-with-Words.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "Carnegie Mellon's Eberly Center defines practice as spaced when sessions are separated by a day or more and gives a general (not vocabulary-specific) guideline that optimal gaps are roughly 10-20% of the desired retention time, with two or three spaced encounters giving most of the benefit.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0026",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/",
+    "titulo": "Spaced practice (Teaching resources)",
+    "autor": "Carnegie Mellon University, Eberly Center",
+    "data": "",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Optimal gaps are roughly 10-20% of how long you want students to retain the information"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the CMU Eberly Center page, which is the primary source for its own guidance. It reads: 'we are defining practice as spaced when sessions are separated by a day or more'. It also says 'Optimal gaps are roughly 10–20% of how long you want students to retain the information (Cepeda et al., 2006, 2008)' and 'Two or three encounters separated by time produce benefits; more may have diminishing returns'. The claim's 'giving most of the benefit' is a slight paraphrase of 'more may have diminishing returns'. The guidance is general and not specific to vocabulary. The page has no date but cites 2025-2026 references, so it is current.",
+   "fonte_primaria": "https://www.cmu.edu/teaching/resources/instructionalstrategies/activelearningstrategies/spacedopractice/",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat. The same simplification as c0024 applies: Cepeda et al. (2008) report that the optimal gap ratio declines from about 20-40% (1-week test) to about 5-10% (1-year test), so 'roughly 10-20%' fits only intermediate retention intervals. The ratio was derived from trivia facts and general verbal-learning studies, not classroom L2 vocabulary, where Serrano (2022) finds the lag effect generally unsupported.",
+     "fonte_nao_verificada": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "The Deans for Impact practitioner guide on the science of learning advises that spacing intervals can start short for new material and grow longer as the material is better learned, and that effective practice requires effortful retrieval. It is general guidance, not specific to vocabulary.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0027",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.deansforimpact.org/files/assets/thescienceoflearning2nded.pdf",
+    "titulo": "The Science of Learning (2nd ed.)",
+    "autor": "Deans for Impact",
+    "data": "",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Spacing intervals can be relatively shorter for newer information (e.g., hours or days); as information becomes better learned, the spacing intervals can get longer (e.g., weeks and months)."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the Deans for Impact PDF 'The Science of Learning', 2nd edition, developed with Veronica Yan. It cites works up to 2025-2026, so it is a recent edition. It says effective practice 'Is spaced out over time. Spacing intervals can be relatively shorter for newer information (e.g., hours or days); as information becomes better learned, the spacing intervals can get longer (e.g., weeks and months)' and 'Requires effortful thinking and overt retrieval'. The guidance is general and not specific to vocabulary. The publisher is the primary source for its own guidance.",
+   "fonte_primaria": "https://www.deansforimpact.org/files/assets/thescienceoflearning2nded.pdf",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat. The guide's advice that intervals should start short and grow longer is an expanding schedule. Three syntheses in this run found no advantage of expanding over equal spacing for delayed retention: Kim & Webb (2022, c0003), Latimier et al. (2021, g = 0.034, c0008) and Karpicke & Bauernschmidt (2011, c0016). Serrano (2022) adds Küpper-Tetzel et al. (2014b), Schuetze (2015) and Snoder (2017), with null or mixed results. The advice is harmless but not evidence-backed as a requirement.",
+     "fonte_nao_verificada": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "The free Spacing Guide by cognitive scientists Shana Carpenter and Pooja Agarwal (retrievalpractice.org, 2019) is a 12-page practitioner resource defining spacing as spreading lessons and retrieval over time rather than cramming; the page itself contains no vocabulary-specific evidence.",
+  "angulo": "a1",
+  "confianca": "media",
+  "id": "c0028",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://www.retrievalpractice.org/strategies/2019/1/9/download-our-new-spacing-guide-with-practical-strategies-and-research",
+    "titulo": "Download our new Spacing Guide with practical strategies and research",
+    "autor": "Shana K. Carpenter and Pooja K. Agarwal",
+    "data": "2019-01-09",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "spreading lessons and retrieval opportunities out over time so learning is not crammed all at once."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the retrievalpractice.org post dated 2019-01-09. It describes a free Spacing Guide 'Written by cognitive scientists, and only 12 pages', with Shana K. Carpenter as lead author and Pooja K. Agarwal as co-author. It defines spacing as 'spreading lessons and retrieval opportunities out over time so learning is not crammed all at once'. The page contains no vocabulary-specific evidence. The guide PDF itself was not opened. The page dates from 2019, so it is older practitioner guidance.",
+   "fonte_primaria": "https://www.retrievalpractice.org/strategies/2019/1/9/download-our-new-spacing-guide-with-practical-strategies-and-research",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "The EEF 2021 review of cognitive science in the classroom (University of Birmingham) found a small positive effect for spaced learning if teachers can overcome practical challenges, and cautioned that evidence from everyday classrooms is limited. Taken from a search-result summary because the EEF page returned HTTP 403; not read directly.",
+  "angulo": "a1",
+  "confianca": "baixa",
+  "id": "c0029",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a1",
+    "arquivo": "r1-web-a1-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://educationendowmentfoundation.org.uk/news/new-what-do-we-really-know-about-cognitive-science-in-the-classroom-eef-publishes-new-review-of-the-evidence/",
+    "titulo": "What do we really know about cognitive science in the classroom? EEF publishes new review of the evidence",
+    "autor": "Education Endowment Foundation",
+    "data": "2021",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "the evidence for the application of cognitive science principles in everyday classroom conditions is limited"
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "The EEF news page and the EEF evidence-review page both returned HTTP 403, so I could not read the review itself (Perry et al., 2021, University of Birmingham). Secondary support I did read: the review's lead author, Thomas Perry, writing in Tes Magazine on 16 Jul 2021, said that 'spaced learning evidence revealed a small positive effect if teachers can overcome practical challenges'. A Tes news story the same day (Civinini) quotes the review: 'The evidence for the application of cognitive science principles in everyday classroom conditions is limited'. The claim is consistent with both. The evidence is from 2021, so it is older.",
+   "fonte_primaria": "https://educationendowmentfoundation.org.uk/education-evidence/evidence-reviews/cognitive-science-approaches-in-the-classroom",
+   "antiga": true,
+   "fonte_unica_secundaria": true,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "On an open benchmark of about 350 million Anki reviews from 9,999 collections, the FSRS-6 algorithm had lower log loss than Anki's SM-2 for 99.6% of users. This measures how well each algorithm predicts whether a card will be recalled, not vocabulary learning outcomes, and the cards are not restricted to language study.",
+  "angulo": "a2",
+  "confianca": "alta",
+  "id": "c0030",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://expertium.github.io/Benchmark.html",
+    "titulo": "Benchmark of Spaced Repetition Algorithms",
+    "autor": "Expertium / open-spaced-repetition community",
+    "data": "",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "FSRS-6 (with recency weighting) has a 99.6% superiority over Anki SM-2"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the Expertium benchmark page (undated; it mentions FSRS-7 as the final version, so it is recent): 'This benchmark is based on 9,999 collections and 349,923,850 reviews ... the real number of reviews used for evaluation is around 350 million', and 'FSRS-6 (with recency weighting) has a 99.6% superiority over Anki SM-2, meaning that for 99.6% of users, log loss will be lower with FSRS-6 than with SM-2'. The claim's caveat that this measures prediction of recall is supported by the page's definition of log loss. 'Not restricted to language study' is an inference from 'In Anki, each user makes their own flashcards'; the page does not state the deck subjects.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json",
+   "adversarial": [
+    {
+     "status": "confirmada",
+     "nota": "New caveat (independence). The benchmark is not independent of FSRS. The page's author states 'when I say \"we\", I'm referring to myself and Jarrett Ye, the creator of FSRS'. The page also does not say how the 10k Anki collections were obtained or selected; it describes only filtering. Lower log loss is not shown to produce better retention or lower workload, and no independent controlled trial comparing FSRS and SM-2 on vocabulary outcomes was found in this run. The same caveat applies to c0031 and c0032.",
+     "fonte_nao_verificada": "https://expertium.github.io/Benchmark.html",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ },
+ {
+  "afirmacao": "The benchmark's authors say SM-2 is the only algorithm in it that does not predict recall probability, so they added an interval-to-probability converter they call 'not-so-rigorous'. They add that no fully fair comparison between FSRS and SM-2 is possible.",
+  "angulo": "a2",
+  "confianca": "alta",
+  "id": "c0031",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://expertium.github.io/Benchmark.html",
+    "titulo": "Benchmark of Spaced Repetition Algorithms",
+    "autor": "Expertium / open-spaced-repetition community",
+    "data": "",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "There is no way to have a truly fair, no caveats, comparison between FSRS and SM-2"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Expertium benchmark: SM-2 is 'the only algorithm in the entire benchmark that wasn't originally designed to predict probabilities'; 'We put a not-so-rigorous interval-to-probability converter on top of it'; 'There is no way to have a truly fair, no caveats, comparison between FSRS and SM-2.' Matches. Minor wording: the page says SM-2 was not designed to predict probabilities, rather than that it does not predict them.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "The same benchmark reports limits: AUC scores are modest for all algorithms, optimized FSRS-6 beats default parameters for only 84.3% of users (so it sometimes fails to generalize with little data), and proprietary algorithms such as SuperMemo's cannot be benchmarked.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0032",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://expertium.github.io/Benchmark.html",
+    "titulo": "Benchmark of Spaced Repetition Algorithms",
+    "autor": "Expertium / open-spaced-repetition community",
+    "data": "",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "Proprietary algorithms (such as the latest SuperMemo algorithms) cannot be benchmarked."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Expertium benchmark: 'all spaced repetition algorithms have rather unimpressive AUC scores'; 'FSRS-6 (recency) optimized vs FSRS-6 with default parameters: 84.3% superiority', explained as 'in 16% of cases, FSRS fails to generalize ... more likely to happen if the amount of data (reviews) is low'; and 'We cannot benchmark proprietary algorithms, such as the latest SuperMemo algorithms.' All three limits match.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-0.json"
+  }
+ },
+ {
+  "afirmacao": "SuperMemo's CEO disputes the FSRS benchmark method, arguing that log loss and AUC are 'entirely inappropriate' for measuring calibration, and claims SM-19 beats FSRS in preliminary tests (1-3% vs 15-20% error on its own 'Universal Metric'). This is a vendor claim with unpublished data and is not independent evidence.",
+  "angulo": "a2",
+  "confianca": "baixa",
+  "id": "c0033",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://supermemo.com/en/blog/supermemo-is-better-than-fsrs-by-far",
+    "titulo": "SuperMemo is better than FSRS by far",
+    "autor": "Krzysztof Biedalak (CEO, SuperMemo World)",
+    "data": "2025-10-13",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "The above data from preliminary tests shows SM-19 outperforming the current version of FSRS by a significant margin."
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Opened the SuperMemo blog post by CEO Krzysztof Biedalak (13.10.2025), the primary source for the vendor's own opinion. It says Log Loss and AUC 'are entirely inappropriate for measuring the calibrational precision of a spaced repetition algorithm'. On its 'Universal Metric' it reports SM-19 at 1-3% and optimized FSRS at 15-20%, and states: 'The above data from preliminary tests shows SM-19 outperforming the current version of FSRS'. No dataset or method is published. The claim correctly labels this as a vendor claim and not independent evidence.",
+   "fonte_primaria": "https://supermemo.com/en/blog/supermemo-is-better-than-fsrs-by-far",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "Duolingo's half-life regression (HLR) model, fitted to Duolingo learner logs, cut error in predicting student recall by more than 45% against baselines (including the Leitner system), and raised daily engagement by 12% in an operational user study. The error figure concerns prediction of recall, not measured long-term vocabulary retention, and the authors were the vendor's own staff.",
+  "angulo": "a2",
+  "confianca": "alta",
+  "id": "c0034",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://aclanthology.org/P16-1174.pdf",
+    "titulo": "A Trainable Spaced Repetition Model for Language Learning",
+    "autor": "Burr Settles; Brendan Meeder",
+    "data": "2016-08",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "reducing error by 45%+ compared to several baselines at predicting student recall rates"
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Opened the full ACL 2016 paper. The abstract wording matches: HLR reduced error by '45%+ compared to several baselines at predicting student recall rates' and improved 'daily student engagement by 12% in an operational user study'. The body qualifies both figures. (1) The 45% applies to mean absolute error against Leitner (0.235 to 0.128) and Pimsleur. Against logistic regression (0.211) the cut is about 39%, and against a constant predictor (0.175) about 27%. Leitner had the highest AUC. (2) In the HLR vs Leitner user experiment (6 weeks, about 1M students), daily retention changed by only +0.3% for any activity (not significant) and fell 7.3% for practice. The +12.0% came from Experiment II, which compared HLR without lexeme features against full HLR (2 weeks, 3.3M students). The metric was next-day return rate, not vocabulary retention. Authors were Duolingo staff. The paper dates from 2016, so it is older evidence about a vendor's current system.",
+   "fonte_primaria": "https://aclanthology.org/P16-1174.pdf",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "In a semester-long beginning Spanish course with 62 university students, more days studying with Anki were associated with better end-of-semester Spanish performance, controlling for baseline ability, motivation, self-efficacy and beliefs. The design was correlational, since use was a class requirement without a control group, and students were reluctant to use the app and reported low enjoyment.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0035",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1080/09588221.2018.1552975",
+    "titulo": "Enhancing L2 learning through a mobile assisted spaced-repetition tool: an effective but bitter pill?",
+    "autor": "Aroline E. Seibert Hanson; Christina M. Brown",
+    "data": "2019-02-07",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "students were reluctant to use the app and reported low enjoyment"
+   }
+  ],
+  "veredito": {
+   "status": "confirmada",
+   "nota": "Read the publisher abstract of Seibert Hanson and Brown (CALL 33(1-2), published online 2019-02-07) via its OpenAlex DOI record. The Taylor & Francis page returned 403. The abstract confirms: 62 university learners in a semester-long beginning Spanish course, assigned to study with Anki as a class requirement. It reports 'a positive relationship between days studying with Anki and Spanish performance at the end of the semester even while controlling for baseline abilities and for motivation, self-efficacy, and beliefs', and that 'students were reluctant to use the app and reported low enjoyment'. The correlational, no-control-group description is inferred from the abstract: every student was assigned, and the effect is a dose-response relationship. I did not see an explicit 'no control group' statement because the full text was not opened. The study dates from 2019, so it is older evidence.",
+   "fonte_primaria": "https://doi.org/10.1080/09588221.2018.1552975",
+   "antiga": true,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "A survey cited in a 2025 ReCALL paper found that four of six commercial smartphone flashcard apps drop a word from further practice on a fixed criterion, for example after one correct response, without regard to the individual learner's performance. The ReCALL authors cite this as a limit of such apps because the number of trials needed for long-term retention varies between learners.",
+  "angulo": "a2",
+  "confianca": "media",
+  "id": "c0036",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1017/S095834402400020X",
+    "titulo": "Efficiency trumps aptitude: Individualizing computer-assisted second language vocabulary learning",
+    "autor": "Yuichi Suzuki; Tatsuya Nakata; Xuehong (Stella) He",
+    "data": "2025",
+    "tipo": "secundaria",
+    "idioma": "en",
+    "trecho": "Kaitsu (2023), for instance, surveyed six commercially available flashcard apps for smartphones and found that in four apps, the criterion for excluding target vocabulary items from further practice (e.g. after one correct response) is predetermined without considering individual learner performance."
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Opened the 2025 ReCALL article (Cambridge open-access PDF, published online 10 Oct 2024). Its introduction says verbatim that Kaitsu (2023) surveyed six commercial smartphone flashcard apps and that four of them drop an item on a fixed criterion (for example after one correct response) without regard to the learner's performance. The authors go on to say that the number of trials needed varies between learners (Zerr et al., 2018). The statement is accurate about what the ReCALL paper reports. The underlying survey, however, is an unpublished Rikkyo University master's thesis that could not be opened, so the '4 of 6 apps' figure rests only on this second-hand citation.",
+   "fonte_primaria": "https://doi.org/10.1017/S095834402400020X",
+   "antiga": false,
+   "fonte_unica_secundaria": true,
+   "por": "r1-lote-1.json"
+  }
+ },
+ {
+  "afirmacao": "In an experiment with 118 Japanese university students learning 20 low-frequency English words with flashcard software, the number of trials needed to reach a learning criterion in the second session was the strongest predictor of delayed-test retention, and rote-memory aptitude was not a significant predictor. The authors conclude that flashcard scheduling should be individualized rather than fixed.",
+  "angulo": "a2",
+  "confianca": "alta",
+  "id": "c0037",
+  "rodada": 1,
+  "tocado_em": [
+   1
+  ],
+  "origens": [
+   {
+    "familia": "web",
+    "angulo": "a2",
+    "arquivo": "r1-web-a2-en.json"
+   }
+  ],
+  "fontes": [
+   {
+    "url": "https://doi.org/10.1017/S095834402400020X",
+    "titulo": "Efficiency trumps aptitude: Individualizing computer-assisted second language vocabulary learning",
+    "autor": "Yuichi Suzuki; Tatsuya Nakata; Xuehong (Stella) He",
+    "data": "2025",
+    "tipo": "primaria",
+    "idioma": "en",
+    "trecho": "learning efficiency in the second learning session was the strongest predictor of vocabulary retention. Language aptitude, however, did not significantly predict vocabulary retention."
+   }
+  ],
+  "veredito": {
+   "status": "plausivel",
+   "nota": "Opened the full open-access PDF of Suzuki, Nakata and He (ReCALL, published online Oct 2024, 2025 volume). The abstract and results confirm: 118 Japanese-speaking university students; 20 low-frequency English words; flashcard software over two sessions. The number of trials to criterion in session 2 was the strongest predictor of delayed retention, and the aptitude subtest (rote memory, LABJ) did not significantly predict retention. Nuance: what the authors propose individualizing is the learning criterion, i.e. how much practice an item gets before it is dropped. They do not propose individualizing the spacing schedule. The four spacing schedules (Short/Long combinations) were a factor in the design.",
+   "fonte_primaria": "https://doi.org/10.1017/S095834402400020X",
+   "antiga": false,
+   "fonte_unica_secundaria": false,
+   "por": "r1-lote-1.json",
+   "adversarial": [
+    {
+     "status": "plausivel",
+     "nota": "Downgrade (wording). As the first verifier noted from the full open-access PDF, the authors propose individualizing the learning criterion: how many correct retrievals an item gets before it is dropped. They do not propose individualizing the spacing schedule. The four spacing schedules were a design factor, not the target of the recommendation. The claim's 'flashcard scheduling should be individualized rather than fixed' therefore overstates the conclusion and can be read as an endorsement of adaptive spacing that the paper does not make. The sample, materials and predictor results remain supported.",
+     "fonte_nao_verificada": "https://doi.org/10.1017/S095834402400020X",
+     "por": "adv-r1-0.json"
+    }
+   ]
+  }
+ }
+]

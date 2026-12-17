@@ -1,0 +1,128 @@
+{
+ "lote": 0,
+ "vereditos": [
+  {
+   "id": "c0001",
+   "status": "confirmada",
+   "nota": "New caveat (scope). The pooled medium-to-large effect is for explicit, mostly decontextualized knowledge. Zheng, Nakata, Clenton & Boutorwick (2026, SSLLT 16(2), abstract and discussion, read in full) replicated Nakata & Elgort (2021): spacing beat massing on meaning recall and form-meaning matching, but 'For implicit knowledge development, however, (a) neither schedule was effective, and (b) no significant difference was found'. The same paper (footnote 1) says Kim & Webb counted blocked-vs-interleaved comparisons as spacing studies, so the pooled g mixes two manipulations. Serrano (2022, SSLLT 12(3), read in full) reports that Macis et al. (2021) found a significant massed advantage for incidental learning of adjective-noun collocations. Whether Kim & Webb tested for publication bias was not checked (article paywalled).",
+   "fonte_primaria": "https://doi.org/10.14746/ssllt.49487",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0002",
+   "status": "confirmada",
+   "nota": "New caveat (setting). The pooled lag advantage for longer gaps on delayed tests does not reliably appear in classroom studies of L2 vocabulary. Rogers & Cheung (2021, SSLA 43(5), conceptual replication, abstract read): 66 Hong Kong primary pupils, 1-day vs 8-day lags, test 4 weeks later, 'no significant differences between the two learning schedules'; their 2020 original (Language Teaching Research 24(5)) found a slight advantage for the 1-day lag. Serrano (2022) reviews this and adds Serrano & Huang (2021), where the 1-day intensive condition beat 7-day spacing on the delayed test for intentional contextual word learning, and concludes that 'research on inter-session spacing in classroom settings has generally not provided support for the lag effect'. Zheng et al. (2026) say laboratory lag benefits 'are sometimes not replicated in quasi-experimental classroom research'. The delayed lag figure g = 0.40 remains secondary-only.",
+   "fonte_primaria": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0013",
+   "status": "confirmada",
+   "nota": "New caveat (design). In the full text (Psychological Science 4(5), p. 316, Method/Subjects), the four subjects were the authors themselves: 'sharing investigative responsibilities and authorship among 4 subjects who are professional psychologists', two aged 57 and two aged 25-27, with 'self-monitoring of testing procedures'. Subjects were therefore not blind to hypotheses and scored their own tests. Each subject learned a language they had studied before (French for three, German for one). This strengthens the claim's own caution about generalizing from this study to optimal spacing or to typical learners. Copy read: https://www.gwern.net/doc/psychology/spaced-repetition/1993-bahrick.pdf (third-party copy of the published article).",
+   "fonte_primaria": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0020",
+   "status": "plausivel",
+   "nota": "New caveat. The apparent monotonic long-interval pattern rests entirely on Bahrick et al. (1993), whose four subjects were the authors themselves, self-tested, with only three gaps (14, 28, 56 days) (Method, p. 316). Cepeda et al. (2008) themselves attribute the pattern to 56 days being a small fraction of the retention interval. Treat it as an untested boundary, not evidence of monotonic spacing effects.",
+   "fonte_primaria": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0022",
+   "status": "confirmada",
+   "nota": "New caveat. The guide's 'the longer the interval ... the better your long-term retention' is stronger than the evidence. Cepeda et al. (2008) found an inverted U at every retention interval, so gaps beyond the optimum reduce retention. For L2 vocabulary in classrooms, Rogers & Cheung (2021) found no difference between 1-day and 8-day lags at 4 weeks. Serrano & Huang (2021), as reported by Serrano (2022), found the 1-day schedule better than 7 days on a delayed test. Küpper-Tetzel et al. (2014a, per Serrano 2022) found 1-day lags best at 7 days and no short-vs-long difference at 5 weeks. The short-term half of the guide's advice is consistent with that study.",
+   "fonte_primaria": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0023",
+   "status": "confirmada",
+   "nota": "New caveat (provenance and scope). The 1/11/21-day figures come from Cepeda et al. (2008), which the guide reaches through Carpenter et al. (2012). The in-press manuscript (eScholarship qt0kp5q19x, read) says 'For the RIs of 7, 35, 70, and 350 days, the optimal gaps (of those included in the study) were 1, 11, 21, and 21 days'. Three limits follow. The materials were obscure trivia facts, not foreign vocabulary. The optima are the best of a few tested gaps, not estimated optima. The guide omits that the 350-day test had the same 21-day best gap as the 70-day test.",
+   "fonte_primaria": "https://escholarship.org/uc/item/0kp5q19x",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0024",
+   "status": "confirmada",
+   "nota": "New caveat. The 10-20% rule is a simplification of Cepeda et al. (2008). Their abstract says the optimal gap falls 'from about 20 to 40% of a 1-week test delay to about 5 to 10% of a 1-year test delay', so a fixed 10-20% is too short for retention of about a week and too long for a year or more. The 'progressively further apart' half conflicts with the pooled nulls for expanding vs equal spacing (Kim & Webb 2022, c0003; Latimier et al. 2021, c0008; Karpicke & Bauernschmidt 2011, c0016). Serrano (2022) concludes 'it is not clear yet how long inter-session lags should be in spaced vocabulary practice'.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": true,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0026",
+   "status": "confirmada",
+   "nota": "New caveat. The same simplification as c0024 applies: Cepeda et al. (2008) report that the optimal gap ratio declines from about 20-40% (1-week test) to about 5-10% (1-year test), so 'roughly 10-20%' fits only intermediate retention intervals. The ratio was derived from trivia facts and general verbal-learning studies, not classroom L2 vocabulary, where Serrano (2022) finds the lag effect generally unsupported.",
+   "fonte_primaria": "https://pubmed.ncbi.nlm.nih.gov/19076480/",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0027",
+   "status": "confirmada",
+   "nota": "New caveat. The guide's advice that intervals should start short and grow longer is an expanding schedule. Three syntheses in this run found no advantage of expanding over equal spacing for delayed retention: Kim & Webb (2022, c0003), Latimier et al. (2021, g = 0.034, c0008) and Karpicke & Bauernschmidt (2011, c0016). Serrano (2022) adds Küpper-Tetzel et al. (2014b), Schuetze (2015) and Snoder (2017), with null or mixed results. The advice is harmless but not evidence-backed as a requirement.",
+   "fonte_primaria": "https://doi.org/10.14746/ssllt.2022.12.3.2",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0030",
+   "status": "confirmada",
+   "nota": "New caveat (independence). The benchmark is not independent of FSRS. The page's author states 'when I say \"we\", I'm referring to myself and Jarrett Ye, the creator of FSRS'. The page also does not say how the 10k Anki collections were obtained or selected; it describes only filtering. Lower log loss is not shown to produce better retention or lower workload, and no independent controlled trial comparing FSRS and SM-2 on vocabulary outcomes was found in this run. The same caveat applies to c0031 and c0032.",
+   "fonte_primaria": "https://expertium.github.io/Benchmark.html",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  },
+  {
+   "id": "c0037",
+   "status": "plausivel",
+   "nota": "Downgrade (wording). As the first verifier noted from the full open-access PDF, the authors propose individualizing the learning criterion: how many correct retrievals an item gets before it is dropped. They do not propose individualizing the spacing schedule. The four spacing schedules were a design factor, not the target of the recommendation. The claim's 'flashcard scheduling should be individualized rather than fixed' therefore overstates the conclusion and can be read as an endorsement of adaptive spacing that the paper does not make. The sample, materials and predictor results remain supported.",
+   "fonte_primaria": "https://doi.org/10.1017/S095834402400020X",
+   "antiga": false,
+   "fonte_unica_secundaria": false
+  }
+ ],
+ "faltando": [
+  {
+   "lacuna": "Publication-bias and lab-vs-classroom moderator results of Kim & Webb (2022) not checked; article paywalled",
+   "url": "https://doi.org/10.1111/lang.12479"
+  },
+  {
+   "lacuna": "Classroom L2 vocabulary lag studies absent from candidates: Rogers & Cheung 2020 (LTR 24(5)) and 2021 replication, Serrano & Huang 2018/2021, Kuepper-Tetzel et al. 2014a/b; they mostly fail to show a longer-lag advantage",
+   "url": "https://doi.org/10.1017/S0272263120000236"
+  },
+  {
+   "lacuna": "State-of-the-art review of distribution-of-practice in L2 (Serrano 2022) not among candidates; covers classroom null lag results, expanding-vs-equal conflicts, massed advantage for incidental collocations and for fluency/pronunciation",
+   "url": "https://doi.org/10.14746/ssllt.2022.12.3.2"
+  },
+  {
+   "lacuna": "Boundary: spacing did not improve implicit vocabulary knowledge (Nakata & Elgort 2021; Zheng et al. 2026); contextual/incidental learning shows weaker or no lag effects",
+   "url": "https://doi.org/10.14746/ssllt.49487"
+  },
+  {
+   "lacuna": "Cepeda et al. (2009) includes a Swahili-English vocabulary experiment on gap x retention interval; the closest L2-like primary for the ridgeline, not yet a candidate",
+   "url": "https://home.cs.colorado.edu/~mozer/Research/Selected%20Publications/reprints/Cepedaetal2009.pdf"
+  },
+  {
+   "lacuna": "No independent controlled trial found comparing SRS algorithms (FSRS vs SM-2 or vendor schedulers) on measured vocabulary retention; benchmark evidence is prediction-only and FSRS-affiliated",
+   "url": "https://expertium.github.io/Benchmark.html"
+  },
+  {
+   "lacuna": "Durability beyond one year for L2 vocabulary rests on Bahrick et al. 1993 (4 author-subjects, self-tested); no larger long-term L2 study found",
+   "url": "https://doi.org/10.1111/j.1467-9280.1993.tb00571.x"
+  },
+  {
+   "lacuna": "Grammar lag evidence (Suzuki & DeKeyser 2017; Kasprowicz, Marsden & Sephton 2019, MLJ 103(3), shorter or equal lags as good) is out of vocabulary scope but limits generalizing from vocabulary to 'L2 learning'",
+   "url": "https://doi.org/10.1111/modl.12586"
+  }
+ ],
+ "nota": "Round 1 adversarial review of the 37 IDs. Downgrade: c0037 (confirmada to plausivel). New caveats with unchanged status: c0001, c0002, c0013, c0020, c0022, c0023, c0024, c0026, c0027, c0030. New counterevidence to verify independently: Serrano 2022 review https://doi.org/10.14746/ssllt.2022.12.3.2 (read in full); Rogers & Cheung 2021 https://doi.org/10.1017/S0272263120000236 (abstract read); Zheng et al. 2026 https://doi.org/10.14746/ssllt.49487 (read in full); Cepeda et al. 2008 manuscript https://escholarship.org/uc/item/0kp5q19x (optimal gaps 1/11/21/21 days); Bahrick et al. 1993 full text (subjects were the authors); Expertium benchmark (author is an FSRS collaborator). Contrary views searched and absent: no replication failure of the basic spaced-over-massed advantage for explicit L2 vocabulary; no superseding meta-analysis after Kim & Webb 2022. The program-level literature favoring intensive L2 courses (Collins et al.; Serrano 2011, per Serrano 2022) concerns course scheduling, not item review, and is a different construct. No changes for c0003-c0012, c0014-c0019, c0021, c0025, c0028, c0029, c0031-c0036 beyond the first verifier's notes."
+}

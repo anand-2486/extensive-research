@@ -2,6 +2,10 @@
 
 All notable changes are recorded here. Versions follow [Semantic Versioning](https://semver.org); the version in `.claude-plugin/plugin.json` matches the git tag.
 
+## Unreleased
+
+- Add a real quick-effort report run under `examples/spaced-practice-vocabulary/`.
+
 ## 0.1.0 — 2026-12-17
 
 First public release.
