@@ -1,0 +1,15 @@
+{
+  "name": "gsouza0",
+  "description": "Agent skills by gsouza0: multi-agent deep research with independent verification.",
+  "owner": {
+    "name": "gsouza0",
+    "url": "https://github.com/gsouza0"
+  },
+  "plugins": [
+    {
+      "name": "extensive-research",
+      "source": "./",
+      "description": "Multi-agent deep research with independent verification"
+    }
+  ]
+}

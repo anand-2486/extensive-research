@@ -1,0 +1,33 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Compile scripts
+        run: python -m py_compile skills/extensive-research/scripts/*.py
+      - name: Script help runs
+        run: python skills/extensive-research/scripts/consolidar.py --help
+      - name: Manifests are valid JSON
+        run: |
+          python -m json.tool .claude-plugin/plugin.json > /dev/null
+          python -m json.tool .claude-plugin/marketplace.json > /dev/null
+      - name: SKILL.md has name and description
+        run: |
+          head -n 20 skills/extensive-research/SKILL.md | grep -q '^name: extensive-research$'
+          head -n 20 skills/extensive-research/SKILL.md | grep -q '^description: '

@@ -1,0 +1,5 @@
+# Codex
+
+Follow the [dispatch plan](generic.md). Use the subagent tools available in the current session when delegation is authorized. Where the API exposes them, use `spawn_agent` for each assignment and `wait_agent` for results. Pass file paths and the assignment into a fresh context, using `fork_turns="none"` when available. A verifier gets the brief, its batch and the recorded evidence so it can open the sources itself. It needs no copy of the search conversation. If a harness requires an explicit request for delegation, obtain it in the pre-run briefing.
+
+Use the current configured model unless the user has chosen available model overrides. Dispatch waves sized to available slots. Release completed worker slots when the toolset supports it. A worker's own browsing and file permissions determine which tasks it can complete. A parent holding the only web tool can prepare a source corpus for independent readers, with original URLs and access dates. Record when independent readers only had saved copies. For a session without delegation or source access, use the capability fallback in the dispatch plan.

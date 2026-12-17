@@ -1,0 +1,20 @@
+{
+  "name": "extensive-research",
+  "version": "0.1.0",
+  "description": "Multi-agent deep research with independent verification: source-linked reports and entity censuses, resumable across sessions.",
+  "author": {
+    "name": "gsouza0",
+    "url": "https://github.com/gsouza0"
+  },
+  "homepage": "https://github.com/gsouza0/extensive-research",
+  "repository": "https://github.com/gsouza0/extensive-research",
+  "license": "Apache-2.0",
+  "keywords": [
+    "deep-research",
+    "agent-skills",
+    "verification",
+    "multi-agent",
+    "census"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

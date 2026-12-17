@@ -1,0 +1,3 @@
+# Academic search
+
+Search the assigned angle and languages within the agreed budget. Use discipline-specific indexes, conference proceedings, preprint repositories and regional scholarly databases. Follow references and later citations of the most relevant papers. Read the abstract, methods and results needed to check the claim, including population, comparator, limitations and units. Use reviews to find original studies. Record preprint status and keep conflicting results as separate items. In census mode collect the requested entities and columns. Record queries, coverage and inaccessible texts using the shared evidence format.
